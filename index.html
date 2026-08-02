@@ -1,0 +1,1263 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>马克思主义 · 源与流 | 全球思想史导览</title>
+<meta name="description" content="马克思主义思想史导览：全球视野时间轴、重点人物索引与核心概念词典，链接至中文马克思主义文库原文。">
+<script src="https://cdn.tailwindcss.com"></script>
+<script>
+tailwind.config={
+ darkMode:'class',
+ theme:{extend:{
+  colors:{
+   ink:'rgb(var(--c-ink) / <alpha-value>)',
+   paper:'rgb(var(--c-paper) / <alpha-value>)',
+   card:'rgb(var(--c-card) / <alpha-value>)',
+   crimson:'rgb(var(--c-crimson) / <alpha-value>)',
+   rust:'rgb(var(--c-rust) / <alpha-value>)',
+   gold:'rgb(var(--c-gold) / <alpha-value>)',
+   slate2:'rgb(var(--c-slate2) / <alpha-value>)'
+  },
+  fontFamily:{serif:['Georgia','Songti SC','SimSun','serif']}
+ }}}
+</script>
+<style>
+ :root{
+  --c-ink:25 24 23; --c-paper:247 244 238; --c-card:255 253 249;
+  --c-crimson:140 28 19; --c-rust:191 67 66; --c-gold:201 162 39; --c-slate2:87 84 78;
+ }
+ html.dark{
+  --c-ink:236 231 222; --c-paper:26 24 22; --c-card:35 32 30;
+  --c-crimson:226 96 76; --c-rust:214 112 92; --c-gold:216 178 76; --c-slate2:172 166 154;
+ }
+ html{scroll-behavior:smooth}
+ body{-webkit-font-smoothing:antialiased}
+ html.dark .bg-white{background-color:rgb(var(--c-card)) !important}
+ html.dark .bg-amber-50{background-color:rgb(var(--c-card)) !important}
+ html.dark .bg-gold{color:#17150f !important}
+ .deep{background:#191817;color:#f7f4ee}
+ html.dark .deep{background:rgb(var(--c-card));color:rgb(var(--c-ink))}
+ .deep .muted{color:rgba(247,244,238,.75)}
+ html.dark .deep .muted{color:rgb(var(--c-slate2))}
+ .deep .faint{color:rgba(247,244,238,.45)}
+ html.dark .deep .faint{color:rgb(var(--c-slate2))}
+ .deep .hl{color:#c9a227}
+ html.dark .deep .hl{color:rgb(var(--c-gold))}
+ .deep strong{color:#fff}
+ html.dark .deep strong{color:rgb(var(--c-ink))}
+ .deep .box{background:rgba(247,244,238,.05);border:1px solid rgba(247,244,238,.12)}
+ html.dark .deep .box{background:rgb(var(--c-paper));border-color:rgb(var(--c-slate2)/.28)}
+ .deep .btn-o{border:1px solid rgba(247,244,238,.25)}
+ html.dark .deep .btn-o{border-color:rgb(var(--c-slate2)/.45)}
+ .reveal{opacity:0;transform:translateY(20px);transition:all .6s cubic-bezier(.2,.7,.3,1)}
+ .reveal.on{opacity:1;transform:none}
+ ::selection{background:#c9a227;color:#191817}
+ .tlwrap::before{content:'';position:absolute;left:9px;top:6px;bottom:6px;width:2px;
+   background:linear-gradient(rgb(var(--c-rust)),rgb(var(--c-gold)),rgb(var(--c-crimson)),transparent)}
+ .chip.act{background:rgb(var(--c-crimson));color:rgb(var(--c-paper));border-color:rgb(var(--c-crimson))}
+ .tab{position:relative;white-space:nowrap;padding:.65rem .1rem;color:rgb(var(--c-slate2));transition:color .2s}
+ .tab:hover{color:rgb(var(--c-crimson))}
+ .tab.on{color:rgb(var(--c-crimson));font-weight:700}
+ .tab.on::after{content:'';position:absolute;left:0;right:0;bottom:-1px;height:2px;background:rgb(var(--c-crimson))}
+ .noscroll{overflow:hidden}
+ .fadein{animation:fi .25s ease}
+ @keyframes fi{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+ .pgin{animation:pg .35s ease}
+ @keyframes pg{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
+ .thin::-webkit-scrollbar{width:6px;height:6px}
+ .thin::-webkit-scrollbar-thumb{background:rgb(var(--c-slate2)/.35);border-radius:3px}
+ .noscb::-webkit-scrollbar{display:none}
+ .noscb{-ms-overflow-style:none;scrollbar-width:none}
+ .line-clamp-3{display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
+</style>
+</head>
+<body class="bg-paper text-ink font-serif">
+
+<!-- ══════════ 顶部：品牌栏 + 栏目标签栏 ══════════ -->
+<header id="nav" class="fixed inset-x-0 top-0 z-40 bg-paper/95 backdrop-blur transition-all">
+ <div class="max-w-7xl mx-auto px-5 sm:px-8 flex items-center justify-between h-16">
+  <a href="#/home" class="flex items-center gap-2 shrink-0">
+   <span class="w-8 h-8 rounded-full bg-crimson text-paper grid place-items-center text-sm font-bold">马</span>
+   <span class="font-bold tracking-wide hidden sm:inline">马克思主义 · 源与流</span>
+  </a>
+  <div class="flex items-center gap-2 sm:gap-3">
+   <button onclick="toggleTheme()" id="themeBtn" title="切换深色模式"
+    class="w-9 h-9 rounded-full border border-ink/20 hover:border-crimson transition grid place-items-center">🌙</button>
+   <button onclick="openList()" class="px-4 py-1.5 rounded-full bg-crimson text-paper hover:bg-rust transition text-sm">
+    书单 <span id="cnt" class="ml-1 text-xs bg-gold text-ink rounded-full px-1.5">0</span>
+   </button>
+  </div>
+ </div>
+ <nav class="border-t border-ink/10">
+  <div id="tabs" class="max-w-7xl mx-auto px-5 sm:px-8 flex gap-6 sm:gap-8 text-sm overflow-x-auto noscb"></div>
+ </nav>
+</header>
+
+<main class="pt-[7.2rem]">
+
+<!-- ══════════ 页面：首页 ══════════ -->
+<section data-page="home" class="page hidden">
+ <div class="relative min-h-[76vh] flex items-center overflow-hidden">
+  <div class="absolute -right-40 -top-40 w-[40rem] h-[40rem] rounded-full bg-crimson/5 blur-3xl"></div>
+  <div class="absolute -left-32 bottom-0 w-[30rem] h-[30rem] rounded-full bg-gold/10 blur-3xl"></div>
+  <div class="relative max-w-7xl mx-auto px-5 sm:px-8 py-16 w-full">
+   <p class="reveal text-sm tracking-[.3em] text-rust mb-5">1818 — 至今 · 一部全球思想史</p>
+   <h1 class="reveal text-4xl sm:text-6xl lg:text-7xl font-bold leading-[1.14] mb-7 max-w-4xl">
+    马克思主义<br><span class="text-crimson">从何而来，向何而去</span>
+   </h1>
+   <p class="reveal text-lg text-slate2 leading-relaxed max-w-2xl mb-9">
+    它诞生于十九世纪欧洲的工厂与书斋之间，随后走遍俄国、中国、亚洲、拉美与非洲，
+    在每一片土地上被重新解释、争论和改写。<br>
+    这里提供一条<strong class="text-ink">时间线</strong>、一份<strong class="text-ink">人物索引</strong>和一本<strong class="text-ink">概念词典</strong>，
+    帮你在庞大的文献海洋里找到入口。
+   </p>
+   <div class="reveal flex flex-wrap gap-4 mb-14">
+    <a href="#/history" class="px-7 py-3 rounded-full bg-crimson text-paper hover:bg-rust transition shadow-lg shadow-crimson/20">进入时间轴</a>
+    <a href="#/people" class="px-7 py-3 rounded-full border border-ink/25 hover:border-crimson hover:text-crimson transition">浏览人物</a>
+   </div>
+   <div class="reveal grid grid-cols-2 sm:grid-cols-4 gap-6 max-w-3xl border-t border-ink/10 pt-8">
+    <div><div class="text-3xl font-bold text-crimson" id="s1">0</div><div class="text-sm text-slate2 mt-1">历史节点</div></div>
+    <div><div class="text-3xl font-bold text-crimson" id="s2">0</div><div class="text-sm text-slate2 mt-1">收录人物</div></div>
+    <div><div class="text-3xl font-bold text-crimson" id="s4">0</div><div class="text-sm text-slate2 mt-1">核心概念</div></div>
+    <div><div class="text-3xl font-bold text-crimson" id="s3">0</div><div class="text-sm text-slate2 mt-1">代表著作</div></div>
+   </div>
+  </div>
+ </div>
+ <div class="max-w-7xl mx-auto px-5 sm:px-8 pb-20">
+  <div class="grid md:grid-cols-3 gap-5">
+   <a href="#/history" class="reveal p-7 rounded-2xl bg-card border border-ink/8 hover:border-crimson/40 hover:shadow-xl transition block">
+    <div class="text-xs tracking-widest text-rust mb-2">栏目一</div>
+    <h3 class="text-xl font-bold mb-2">历史发展</h3>
+    <p class="text-sm text-slate2 leading-relaxed mb-3">三十余个节点的全球时间轴，可按七个地区筛选，节点下方可直接跳到相关人物。</p>
+    <span class="text-sm text-crimson">进入 →</span>
+   </a>
+   <a href="#/people" class="reveal p-7 rounded-2xl bg-card border border-ink/8 hover:border-crimson/40 hover:shadow-xl transition block">
+    <div class="text-xs tracking-widest text-rust mb-2">栏目二</div>
+    <h3 class="text-xl font-bold mb-2">人物</h3>
+    <p class="text-sm text-slate2 leading-relaxed mb-3">从马克思到贝尔·胡克斯，可搜索、可按流派筛选，附生平、贡献、代表著作与相关概念。</p>
+    <span class="text-sm text-crimson">进入 →</span>
+   </a>
+   <a href="#/dict" class="reveal p-7 rounded-2xl bg-card border border-ink/8 hover:border-crimson/40 hover:shadow-xl transition block">
+    <div class="text-xs tracking-widest text-rust mb-2">栏目三</div>
+    <h3 class="text-xl font-bold mb-2">概念词典</h3>
+    <p class="text-sm text-slate2 leading-relaxed mb-3">三十余个核心术语的一句话定义与详解，标注首次提出的著作，可跳转相关人物。</p>
+    <span class="text-sm text-crimson">进入 →</span>
+   </a>
+  </div>
+ </div>
+</section>
+
+<!-- ══════════ 页面：历史发展 ══════════ -->
+<section data-page="history" class="page hidden py-14">
+ <div class="max-w-7xl mx-auto px-5 sm:px-8">
+  <div class="reveal mb-8">
+   <p class="text-sm tracking-[.25em] text-rust mb-3">栏目一</p>
+   <h2 class="text-3xl sm:text-4xl font-bold mb-4">历史发展 · 全球时间轴</h2>
+   <p class="text-slate2 max-w-2xl leading-relaxed">
+    马克思主义从来不只是欧洲的故事。点击下方标签，可以只看某个地区的线索；
+    节点下方的人物按钮，会带你跳到人物栏并高亮对应卡片。
+   </p>
+  </div>
+  <div class="reveal flex flex-wrap gap-2 mb-10" id="rfilter"></div>
+  <div class="relative tlwrap pl-8 space-y-8" id="timeline"></div>
+ </div>
+</section>
+
+<!-- ══════════ 页面：人物 ══════════ -->
+<section data-page="people" class="page hidden py-14">
+ <div class="max-w-7xl mx-auto px-5 sm:px-8">
+  <div class="reveal mb-8">
+   <p class="text-sm tracking-[.25em] text-rust mb-3">栏目二</p>
+   <h2 class="text-3xl sm:text-4xl font-bold mb-4">人物 · 谁在书写这段历史</h2>
+   <p class="text-slate2 max-w-2xl leading-relaxed">
+    点击任一人物卡片，查看生平、主要贡献、代表著作与相关概念；著作可加入书单，或直接跳转文库阅读原文。
+   </p>
+  </div>
+  <div class="reveal flex flex-col lg:flex-row lg:items-center gap-4 mb-8">
+   <div class="relative flex-1 max-w-md">
+    <input id="q" type="search" placeholder="搜索姓名、国别或关键词，如「霸权」「异化」…"
+     class="w-full pl-11 pr-4 py-3 rounded-full bg-white border border-ink/12 focus:border-crimson focus:outline-none focus:ring-2 focus:ring-crimson/15 transition">
+    <span class="absolute left-4 top-1/2 -translate-y-1/2 text-slate2">🔍</span>
+   </div>
+   <div id="cfilter" class="flex flex-wrap gap-2"></div>
+  </div>
+  <p id="empty" class="hidden text-slate2 py-10 text-center">没有找到匹配的人物，换个关键词试试。</p>
+  <div id="grid" class="grid sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-5"></div>
+ </div>
+</section>
+
+<!-- ══════════ 页面：概念词典 ══════════ -->
+<section data-page="dict" class="page hidden py-14">
+ <div class="max-w-7xl mx-auto px-5 sm:px-8">
+  <div class="reveal mb-8">
+   <p class="text-sm tracking-[.25em] text-rust mb-3">栏目三</p>
+   <h2 class="text-3xl sm:text-4xl font-bold mb-4">概念词典 · 核心术语索引</h2>
+   <p class="text-slate2 max-w-2xl leading-relaxed">
+    马克思主义有一套自己的概念工具箱。点击卡片查看一句话定义、详解、首次提出的著作，
+    以及相关人物——可直接跳转到人物栏。
+   </p>
+  </div>
+  <div class="reveal flex flex-col lg:flex-row lg:items-center gap-4 mb-8">
+   <div class="relative flex-1 max-w-md">
+    <input id="dq" type="search" placeholder="搜索术语，如「异化」「霸权」「物化」…"
+     class="w-full pl-11 pr-4 py-3 rounded-full bg-white border border-ink/12 focus:border-crimson focus:outline-none focus:ring-2 focus:ring-crimson/15 transition">
+    <span class="absolute left-4 top-1/2 -translate-y-1/2 text-slate2">🔍</span>
+   </div>
+   <div id="gfilter" class="flex flex-wrap gap-2"></div>
+  </div>
+  <p id="dempty" class="hidden text-slate2 py-10 text-center">没有找到匹配的术语。</p>
+  <div id="dgrid" class="grid sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-5"></div>
+ </div>
+</section>
+
+<!-- ══════════ 页面：阅读清单 ══════════ -->
+<section data-page="read" class="page hidden py-14">
+ <div class="max-w-7xl mx-auto px-5 sm:px-8">
+  <div class="deep rounded-3xl p-8 sm:p-12 grid md:grid-cols-2 gap-12">
+   <div class="reveal">
+    <p class="text-sm tracking-[.25em] hl mb-3">工具</p>
+    <h2 class="text-3xl sm:text-4xl font-bold mb-6">阅读清单</h2>
+    <p class="muted leading-relaxed mb-4">
+     在人物卡片里点击著作旁的 <span class="hl">＋</span>，就能把它加入书单。
+     在正式部署的网址下，书单会保存在你的浏览器本地，关掉网页也不会丢。
+    </p>
+    <p class="muted leading-relaxed mb-6">
+     整理好后有两种导出方式：<strong>导出为网页</strong>（双击就能用浏览器打开，链接直接可点，也方便打印）；
+     <strong>导出为 Markdown</strong>（适合放进 Obsidian、Typora、飞书等笔记软件）。
+    </p>
+    <div class="flex flex-wrap gap-3">
+     <button onclick="openList()" class="px-6 py-3 rounded-full bg-gold text-ink font-bold hover:opacity-90 transition">查看我的书单</button>
+     <button onclick="loadPreset()" class="px-6 py-3 rounded-full btn-o hover:opacity-80 transition">载入「入门六本」</button>
+    </div>
+    <p id="storeInfo" class="text-xs faint mt-5"></p>
+   </div>
+   <div class="reveal p-8 rounded-2xl box">
+    <h3 class="font-bold hl mb-4">建议的阅读顺序</h3>
+    <ol class="space-y-3 text-sm muted leading-relaxed list-decimal list-inside">
+     <li><strong>《共产党宣言》</strong>——一个下午读完，先建立整体印象</li>
+     <li><strong>《社会主义从空想到科学的发展》</strong>——恩格斯讲清"由来"这条线</li>
+     <li><strong>《路易·波拿巴的雾月十八日》</strong>——看理论如何分析真实政治事件</li>
+     <li><strong>《1844年经济学哲学手稿》</strong>——异化概念，哲学味浓</li>
+     <li><strong>《资本论》第一卷</strong>——建议配一本导读，熬过第一章"商品"</li>
+     <li><strong>一位当代学者</strong>——葛兰西、哈维或霍布斯鲍姆，看它今天怎么用</li>
+    </ol>
+   </div>
+  </div>
+ </div>
+</section>
+
+<!-- ══════════ 页面：资源说明 ══════════ -->
+<section data-page="res" class="page hidden py-14">
+ <div class="max-w-7xl mx-auto px-5 sm:px-8">
+  <div class="reveal mb-10">
+   <p class="text-sm tracking-[.25em] text-rust mb-3">资源</p>
+   <h2 class="text-3xl sm:text-4xl font-bold mb-4">去哪里读原文</h2>
+  </div>
+  <div class="grid md:grid-cols-3 gap-5 mb-12">
+   <a href="https://www.marxists.org/chinese/index.html" target="_blank" rel="noopener"
+      class="reveal p-7 rounded-2xl bg-card border border-ink/8 hover:border-crimson/40 hover:shadow-xl transition block">
+    <div class="text-xs tracking-widest text-rust mb-2">主要来源</div>
+    <h3 class="text-lg font-bold mb-2">中文马克思主义文库</h3>
+    <p class="text-sm text-slate2 leading-relaxed mb-3">
+     收录马恩列托卢及中外数百位作者的中译文献，按作者建有独立索引，是中文世界较为完整的公开档案库。
+    </p>
+    <span class="text-sm text-crimson">marxists.org/chinese →</span>
+   </a>
+   <a href="https://www.marxists.org/" target="_blank" rel="noopener"
+      class="reveal p-7 rounded-2xl bg-card border border-ink/8 hover:border-crimson/40 hover:shadow-xl transition block">
+    <div class="text-xs tracking-widest text-rust mb-2">多语种</div>
+    <h3 class="text-lg font-bold mb-2">Marxists Internet Archive</h3>
+    <p class="text-sm text-slate2 leading-relaxed mb-3">
+     母站，含德文／英文原文、手稿影印与图片馆，部分文献提供多种电子格式。
+    </p>
+    <span class="text-sm text-crimson">marxists.org →</span>
+   </a>
+   <div class="reveal p-7 rounded-2xl bg-card border border-ink/8 flex flex-col">
+    <div class="text-xs tracking-widest text-rust mb-2">纸质权威版</div>
+    <h3 class="text-lg font-bold mb-2">编译局译本</h3>
+    <p class="text-sm text-slate2 leading-relaxed mb-4">
+     《马克思恩格斯全集》《马克思恩格斯文集》（十卷本）《列宁全集》，人民出版社。
+     引用和写论文请以此为准，图书馆、正规书店及各高校数据库均可获取。
+     下面几个链接可直接查阅对应的扫描／文字版。
+    </p>
+    <div class="mt-auto flex flex-col gap-2 text-sm">
+     <a href="https://www.marxists.org/chinese/marx/index.htm" target="_blank" rel="noopener"
+        class="text-crimson hover:underline">《马克思恩格斯全集》中文第一版／第二版 PDF ↗</a>
+     <a href="https://www.marxists.org/chinese/lenin/index.htm" target="_blank" rel="noopener"
+        class="text-crimson hover:underline">《列宁全集》文字版／图像版 PDF ↗</a>
+     <a href="https://www.dswxyjy.org.cn/" target="_blank" rel="noopener"
+        class="text-crimson hover:underline">中央党史和文献研究院（原中央编译局）↗</a>
+    </div>
+   </div>
+  </div>
+
+  <div class="reveal p-7 rounded-2xl bg-amber-50 border-l-4 border-gold">
+   <h3 class="font-bold mb-3">关于本站与版权的说明</h3>
+   <ul class="text-sm text-slate2 space-y-2 leading-relaxed">
+    <li>· 本站是个人兴趣搭建的<strong class="text-ink">非营利学习导览</strong>，只提供概述、脉络梳理和外部链接，<strong class="text-ink">不转载、不托管任何著作全文</strong>。</li>
+    <li>· 马恩等人的外文原著虽多已进入公有领域，但<strong class="text-ink">中文译本的著作权归译者及出版机构所有</strong>，请通过正规渠道阅读。</li>
+    <li>· 二十世纪以后学者的作品普遍仍在版权保护期内。</li>
+    <li>· 本站所有介绍性文字为编者归纳整理，难免疏漏，欢迎指正；如涉及权益问题请联系删除。</li>
+   </ul>
+  </div>
+
+  <div class="reveal mt-5 p-7 rounded-2xl bg-card border border-ink/8">
+   <div class="text-xs tracking-widest text-rust mb-2">联系</div>
+   <h3 class="text-lg font-bold mb-3">与站长联系</h3>
+   <p class="text-sm text-slate2 leading-relaxed mb-5 max-w-2xl">
+    内容有错漏、链接失效、想补充人物或概念词条，欢迎告诉我。
+    涉及版权与权益问题也请直接联系，我会尽快处理。
+   </p>
+   <div class="grid sm:grid-cols-2 gap-3">
+    <div class="flex items-center gap-3 p-3.5 rounded-xl bg-white border border-ink/8">
+     <span class="text-xs text-slate2 shrink-0 w-14">微信</span>
+     <span class="flex-1 font-bold text-[15px] break-all">zqppp1216</span>
+     <button onclick="copyTxt('zqppp1216','微信号')"
+       class="shrink-0 text-xs px-3 py-1.5 rounded-full border border-ink/15 hover:border-crimson hover:text-crimson transition">复制</button>
+    </div>
+    <div class="flex items-center gap-3 p-3.5 rounded-xl bg-white border border-ink/8">
+     <span class="text-xs text-slate2 shrink-0 w-14">QQ</span>
+     <span class="flex-1 font-bold text-[15px] break-all">2286398335</span>
+     <button onclick="copyTxt('2286398335','QQ号')"
+       class="shrink-0 text-xs px-3 py-1.5 rounded-full border border-ink/15 hover:border-crimson hover:text-crimson transition">复制</button>
+    </div>
+    <div class="flex items-center gap-3 p-3.5 rounded-xl bg-white border border-ink/8">
+     <span class="text-xs text-slate2 shrink-0 w-14">QQ 邮箱</span>
+     <a href="mailto:2286398335@qq.com" class="flex-1 font-bold text-[15px] text-crimson hover:underline break-all">2286398335@qq.com</a>
+     <button onclick="copyTxt('2286398335@qq.com','邮箱')"
+       class="shrink-0 text-xs px-3 py-1.5 rounded-full border border-ink/15 hover:border-crimson hover:text-crimson transition">复制</button>
+    </div>
+    <div class="flex items-center gap-3 p-3.5 rounded-xl bg-white border border-ink/8">
+     <span class="text-xs text-slate2 shrink-0 w-14">Gmail</span>
+     <a href="mailto:qipingzhang76@gmail.com" class="flex-1 font-bold text-[15px] text-crimson hover:underline break-all">qipingzhang76@gmail.com</a>
+     <button onclick="copyTxt('qipingzhang76@gmail.com','邮箱')"
+       class="shrink-0 text-xs px-3 py-1.5 rounded-full border border-ink/15 hover:border-crimson hover:text-crimson transition">复制</button>
+    </div>
+   </div>
+  </div>
+ </div>
+</section>
+
+<!-- 上一栏目／下一栏目 -->
+<div class="max-w-7xl mx-auto px-5 sm:px-8 pb-16">
+ <div id="pagenav" class="flex justify-between gap-4 border-t border-ink/10 pt-8"></div>
+</div>
+</main>
+
+<footer class="py-10 border-t border-ink/10">
+ <div class="max-w-7xl mx-auto px-5 sm:px-8 flex flex-col sm:flex-row justify-between gap-3 text-sm text-slate2">
+  <p>© <span id="yr"></span> 马克思主义 · 源与流 · 个人学习站点</p>
+  <p>
+   内容仅供学习参考 ·
+   <a href="#/res" class="hover:text-crimson transition underline decoration-ink/20">联系与版权说明</a> ·
+   <a href="mailto:2286398335@qq.com" class="hover:text-crimson transition underline decoration-ink/20">2286398335@qq.com</a>
+  </p>
+ </div>
+</footer>
+
+<!-- ══════════ 弹窗（人物／概念共用） ══════════ -->
+<div id="modal" class="fixed inset-0 z-50 hidden">
+ <div class="absolute inset-0 bg-black/60 backdrop-blur-sm" onclick="closeModal()"></div>
+ <div class="absolute inset-x-0 bottom-0 top-10 sm:inset-10 lg:inset-x-[15%] lg:inset-y-12 bg-paper rounded-t-3xl sm:rounded-3xl overflow-hidden flex flex-col fadein shadow-2xl">
+  <div class="flex items-start justify-between gap-4 p-6 sm:p-8 border-b border-ink/10 shrink-0">
+   <div id="mHead"></div>
+   <button onclick="closeModal()" class="w-9 h-9 rounded-full border border-ink/20 hover:bg-ink hover:text-paper transition shrink-0">✕</button>
+  </div>
+  <div id="mBody" class="p-6 sm:p-8 overflow-y-auto thin"></div>
+ </div>
+</div>
+
+<!-- ══════════ 书单抽屉 ══════════ -->
+<div id="drawer" class="fixed inset-0 z-50 hidden">
+ <div class="absolute inset-0 bg-black/50" onclick="closeList()"></div>
+ <div class="absolute right-0 top-0 bottom-0 w-full sm:w-[26rem] bg-paper shadow-2xl flex flex-col fadein">
+  <div class="p-6 border-b border-ink/10 flex items-center justify-between">
+   <h3 class="text-xl font-bold">我的阅读书单</h3>
+   <button onclick="closeList()" class="w-9 h-9 rounded-full border border-ink/20 hover:bg-ink hover:text-paper transition">✕</button>
+  </div>
+  <div id="dBody" class="flex-1 overflow-y-auto p-6 space-y-3 thin"></div>
+  <div class="p-6 border-t border-ink/10 space-y-3">
+   <button onclick="exportHTML()" class="w-full py-3 rounded-full bg-crimson text-paper hover:bg-rust transition font-bold">⬇ 导出为网页（链接可直接点）</button>
+   <button onclick="exportList()" class="w-full py-2.5 rounded-full border border-ink/20 hover:border-crimson hover:text-crimson transition text-sm">⬇ 导出为 Markdown（给笔记软件用）</button>
+   <button onclick="copyList()" class="w-full py-2.5 rounded-full border border-ink/20 hover:border-crimson hover:text-crimson transition text-sm">📋 复制为文本</button>
+   <button onclick="clearList()" class="w-full py-2.5 rounded-full border border-ink/20 hover:border-crimson hover:text-crimson transition text-sm">清空书单</button>
+  </div>
+ </div>
+</div>
+
+<button id="toTop" class="fixed bottom-6 right-6 w-11 h-11 rounded-full bg-crimson text-paper shadow-lg opacity-0 pointer-events-none transition-all hover:bg-rust z-30">↑</button>
+
+<script>
+/* ═══════════════════════════════════════════════
+   一、数据区 —— 想加内容直接改这里
+   ═══════════════════════════════════════════════ */
+
+const REGIONS = ['全部','欧洲','俄国与苏联','中国','亚洲','拉丁美洲','非洲与中东','北美'];
+
+const TL = [
+{y:'1789',r:['欧洲'],t:'法国大革命',d:'"自由、平等、博爱"的口号与雅各宾专政的实践，为后来的一切革命理论提供了政治词汇与经验教训。马克思晚年仍反复研究这段历史。'},
+{y:'1760s–1840s',r:['欧洲'],t:'英国工业革命',d:'机器大工业造就了人类历史上第一个工业无产阶级，也造就了曼彻斯特那样的贫民窟。恩格斯 1845 年的实地调查即出于此。'},
+{y:'1818 / 1820',r:['欧洲'],t:'马克思、恩格斯出生',people:['marx','engels'],d:'马克思生于特里尔的律师家庭，恩格斯生于巴门的纺织厂主家庭。两种出身，日后合成同一套思想。'},
+{y:'1830s–40s',r:['欧洲'],t:'三大思想来源汇流',d:'德国古典哲学（黑格尔的辩证法、费尔巴哈的唯物主义）、英国古典政治经济学（斯密与李嘉图的劳动价值论）、法国空想社会主义（圣西门、傅立叶、欧文）。'},
+{y:'1838–1848',r:['欧洲'],t:'英国宪章运动',d:'世界上第一次全国规模的工人独立政治运动。恩格斯称其为工人阶级"作为一个阶级"登上历史舞台的标志。'},
+{y:'1844',r:['欧洲'],t:'西里西亚织工起义 · 巴黎会面',people:['marx','engels'],d:'德国织工的自发反抗震动欧洲。同年 8 月，马克思与恩格斯在巴黎相遇，开始持续四十年的合作。'},
+{y:'1848',r:['欧洲','全球'],t:'《共产党宣言》与欧洲革命',hi:1,people:['marx','engels'],d:'2 月《宣言》在伦敦以德文印行，几乎同时，革命浪潮席卷法、德、奥、匈、意。革命虽被镇压，但一份纲领性文件从此流传下来。'},
+{y:'1857–58',r:['欧洲'],t:'《政治经济学批判大纲》写作',people:['marx'],d:'俗称《大纲》(Grundrisse)，是《资本论》的初稿性文本，其中"机器论片断"在二十世纪被反复重读。'},
+{y:'1861–65',r:['北美'],t:'美国内战',people:['marx'],d:'马克思为《纽约每日论坛报》长期撰稿，并以第一国际名义致信林肯。他认为奴隶制的废除是美国工人运动的前提。'},
+{y:'1864',r:['欧洲','全球'],t:'第一国际成立',hi:1,people:['marx'],d:'国际工人协会在伦敦成立，马克思起草成立宣言。这是各国工人运动第一次有了跨国组织形式，也是他与蒲鲁东派、巴枯宁派长期论战的舞台。'},
+{y:'1867',r:['欧洲'],t:'《资本论》第一卷出版',hi:1,people:['marx'],d:'历经近二十年研究，德文版在汉堡问世。第二、三卷由恩格斯在马克思身后整理出版（1885、1894）。'},
+{y:'1871',r:['欧洲'],t:'巴黎公社',hi:1,people:['marx'],d:'存续 72 天的工人政权。马克思在《法兰西内战》中总结其经验——尤其是"工人阶级不能简单掌握现成国家机器"这一论断，成为后世争论的焦点。'},
+{y:'1875 / 1883',r:['欧洲'],t:'《哥达纲领批判》 · 马克思逝世',people:['marx'],d:'前者提出"各尽所能，按需分配"的著名表述与过渡时期问题。1883 年 3 月 14 日马克思在伦敦去世，葬于海格特公墓。'},
+{y:'1889',r:['欧洲','全球'],t:'第二国际成立',d:'在巴黎召开成立大会，确立五一国际劳动节。此后二十五年是社会民主党组织大发展的时期，德国社民党一度成为世界最大政党。'},
+{y:'1895–1903',r:['欧洲','俄国与苏联'],t:'修正主义论战与俄国分裂',people:['bernstein','kautsky','luxemburg','plekhanov'],d:'恩格斯逝世后，伯恩施坦提出改良主义主张，卢森堡、考茨基先后反驳。1903 年俄国社会民主工党分裂为布尔什维克与孟什维克。'},
+{y:'1905',r:['俄国与苏联'],t:'俄国第一次革命',people:['trotsky'],d:'"流血星期日"引发全国罢工，苏维埃这一组织形式首次出现。托洛茨基由此提出"不断革命论"雏形。'},
+{y:'1910',r:['欧洲','全球'],t:'国际妇女节的提议',people:['zetkin'],d:'蔡特金在哥本哈根国际社会主义妇女大会上提议设立国际妇女节，将妇女解放议题正式纳入国际工人运动纲领。'},
+{y:'1914',r:['欧洲','全球'],t:'一战爆发 · 第二国际破产',hi:1,people:['luxemburg','lenin'],d:'多国社会民主党投票支持本国战争拨款，国际主义誓言瓦解。卢森堡、李卜克内西、列宁分别从不同方向提出反战立场，运动就此分裂。'},
+{y:'1917',r:['俄国与苏联'],t:'俄国二月革命与十月革命',hi:1,people:['lenin','trotsky'],d:'沙皇退位，临时政府与苏维埃并存；十月布尔什维克夺取政权。马克思主义第一次成为一个大国的执政意识形态，也第一次面对"执政之后怎么办"的问题。'},
+{y:'1919',r:['欧洲','中国','全球'],t:'共产国际成立 · 德国革命失败 · 五四运动',hi:1,people:['lenin','luxemburg','lidazhao','chenduxiu'],d:'3 月第三国际在莫斯科成立；1 月卢森堡与卡尔·李卜克内西在柏林遇害；5 月中国爆发五四运动，马克思主义开始在中国知识界大规模传播。'},
+{y:'1920–1925',r:['亚洲','非洲与中东'],t:'亚非共产主义组织兴起',people:['kotoku'],d:'1920 年印尼共产党（亚洲最早之一）、印度共产党相继成立；1920 年巴库东方各民族代表大会把民族解放与阶级斗争议题联结起来；土耳其、埃及、越南也出现早期组织。'},
+{y:'1921',r:['中国'],t:'中国共产党成立',hi:1,people:['lidazhao','chenduxiu'],d:'7 月在上海召开一大。此前李大钊、陈独秀已通过《新青年》《每周评论》系统介绍唯物史观，共产国际代表马林参与了建党过程。'},
+{y:'1923–1937',r:['欧洲'],t:'西方马克思主义的诞生',hi:1,people:['lukacs','gramsci'],d:'卢卡奇《历史与阶级意识》与科尔施《马克思主义和哲学》同于 1923 年出版；同年法兰克福社会研究所成立；葛兰西自 1929 年起在狱中写下《狱中札记》。研究重心从经济基础转向文化、意识形态与主体性。'},
+{y:'1928',r:['拉丁美洲'],t:'马里亚特吉《关于秘鲁国情的七篇论文》',people:['mariategui'],d:'秘鲁思想家把马克思主义与印第安原住民的公社传统结合，反对生搬硬套欧洲模式，被视为拉美本土马克思主义的开端。'},
+{y:'1929–1933',r:['全球'],t:'大萧条',d:'资本主义世界体系遭遇空前危机，各国左翼力量与法西斯主义同时壮大，凯恩斯主义亦在此背景下形成。'},
+{y:'1936–1939',r:['欧洲'],t:'西班牙内战',d:'共和派内部共产党、无政府主义者、马统工党（POUM）路线冲突激烈，国际纵队从五十多个国家赶来参战。'},
+{y:'1939–1945',r:['全球'],t:'第二次世界大战',d:'反法西斯战争重塑了全球政治版图，各国共产党因参与抵抗运动而声望大增，为战后欧亚一系列政权更替埋下伏笔。'},
+{y:'1945–1949',r:['亚洲','欧洲','中国'],t:'战后格局形成',hi:1,people:['maozedong'],d:'东欧各国相继建立人民民主政权；1945 年越南民主共和国宣告独立；1949 年中华人民共和国成立。社会主义从一国扩展为一个阵营。'},
+{y:'1955–1966',r:['亚洲','非洲与中东','拉丁美洲'],t:'去殖民化浪潮',hi:1,people:['guevara','amin'],d:'1955 年万隆会议提出不结盟；1957 年加纳独立，恩克鲁玛提出"非洲社会主义"；1954–62 年阿尔及利亚战争，法农写下《全世界受苦的人》；1959 年古巴革命胜利。'},
+{y:'1956',r:['俄国与苏联','欧洲'],t:'苏共二十大与匈牙利事件',hi:1,people:['thompson','williams'],d:'赫鲁晓夫作秘密报告批判个人崇拜，同年匈牙利事件爆发。大批西欧知识分子退党，"新左派"由此兴起，《新左派评论》1960 年创刊。'},
+{y:'1960s',r:['拉丁美洲','非洲与中东'],t:'依附理论与第三世界马克思主义',people:['amin'],d:'普雷维什、弗兰克、卡多佐等提出中心—外围结构；萨米尔·阿明提出"脱钩"战略；沃勒斯坦随后发展出世界体系论。核心问题变成：为什么有些国家的不发达是被生产出来的？'},
+{y:'1968',r:['欧洲','北美','亚洲','拉丁美洲'],t:'全球 1968',hi:1,people:['althusser','marcuse','sartre'],d:'巴黎五月风暴、布拉格之春、美国反战与民权运动、墨西哥特拉特洛尔科事件、日本全共斗。学生与工人同时上街，马尔库塞、阿尔都塞等成为思想资源。'},
+{y:'1978',r:['中国'],t:'中国改革开放',hi:1,people:['maozedong'],d:'十一届三中全会确立以经济建设为中心，此后逐步形成中国特色社会主义理论体系。关于计划与市场、所有制、发展道路的讨论持续至今。'},
+{y:'1989–1991',r:['欧洲','俄国与苏联'],t:'东欧剧变与苏联解体',hi:1,people:['hobsbawm'],d:'柏林墙倒塌，苏联解体。"历史终结论"一时流行，全球左翼进入深度反思期，学界开始重新区分"马克思"与"苏联模式"。'},
+{y:'1994',r:['拉丁美洲','非洲与中东'],t:'萨帕塔起义 · 南非结束种族隔离',d:'墨西哥恰帕斯的原住民武装以反新自由主义为旗帜，成为全球正义运动的象征；同年南非举行首次不分种族大选，南非共产党参与执政联盟。'},
+{y:'1999–2008',r:['全球','拉丁美洲'],t:'反全球化运动与拉美"粉红浪潮"',d:'1999 年西雅图抗议、2001 年起世界社会论坛（"另一个世界是可能的"）；委内瑞拉、玻利维亚、巴西、厄瓜多尔等国左翼政府相继上台。'},
+{y:'2008',r:['全球'],t:'金融危机与《资本论》重返书店',hi:1,people:['mandel','marx'],d:'次贷危机引发全球衰退，《资本论》在德国等地销量激增。哈维的《资本论》导读公开课在网上广泛传播，学界重启对危机理论的讨论。'},
+{y:'2010s—今',r:['全球'],t:'当代议题：生态、数字劳动、不平等',people:['hooks'],d:'福斯特等发展生态马克思主义与"新陈代谢断裂"概念；平台经济催生数字劳动研究；皮凯蒂《21世纪资本论》重新点燃不平等辩论；MEGA²（马恩全集历史考证版）持续出版，不断改变人们对文本的理解。'}
+];
+
+const CATS = ['全部','奠基者','第二国际','俄国与苏联','中国','西方马克思主义','第三世界','史学与文化','女性主义'];
+
+const P = [
+{n:'卡尔·马克思',en:'Karl Marx',y:'1818–1883',c:'德国',cat:'奠基者',tag:['剩余价值','历史唯物主义','资本'],slug:'marx',
+ bio:'德国哲学家、经济学家、革命者。青年时期由黑格尔哲学出发，经《莱茵报》时期对现实问题的接触转向唯物主义；1849 年流亡伦敦后，在大英博物馆阅览室度过大半生，完成对资本主义生产方式的系统分析。',
+ con:['与恩格斯共同创立历史唯物主义，提出生产力与生产关系的矛盾运动是社会变迁的根本动力','建立剩余价值理论，把利润的来源追溯到生产过程内部','参与创建并实际领导第一国际'],
+ w:[['共产党宣言','1848','与恩格斯合著'],['路易·波拿巴的雾月十八日','1852','历史分析典范'],['政治经济学批判·序言','1859','唯物史观经典表述'],['资本论 第一卷','1867','核心著作'],['法兰西内战','1871','论巴黎公社'],['哥达纲领批判','1875','论过渡时期']]},
+
+{n:'弗里德里希·恩格斯',en:'Friedrich Engels',y:'1820–1895',c:'德国',cat:'奠基者',tag:['自然辩证法','家庭','国家'],slug:'engels',
+ bio:'工厂主之子，却在曼彻斯特实地调查工人生活。他长期经商资助马克思一家，同时独立完成大量理论工作；马克思去世后，他整理出版《资本论》第二、三卷，并把这套学说系统化、通俗化。',
+ con:['最早以实证调查方法记录工业无产阶级的生存状况','把辩证法引入自然科学领域，开创后世争议不断的"自然辩证法"传统','从唯物史观角度考察家庭、私有制与国家的起源'],
+ w:[['英国工人阶级状况','1845','实地调查'],['反杜林论','1878','体系化阐述'],['社会主义从空想到科学的发展','1880','最佳入门读物'],['家庭、私有制和国家的起源','1884',''],['路德维希·费尔巴哈和德国古典哲学的终结','1886','']]},
+
+{n:'保尔·拉法格',en:'Paul Lafargue',y:'1842–1911',c:'法国／古巴出生',cat:'第二国际',tag:['劳动批判','闲暇'],slug:'lafargue',
+ bio:'马克思的女婿，法国工人党创始人之一。他文风讽刺辛辣，在工人运动中承担了大量宣传普及工作。',
+ con:['以《懒惰权》尖锐批判"劳动崇拜"，是最早质疑生产主义的马克思主义者之一','推动法国工人政党的建立与理论普及'],
+ w:[['懒惰权','1880','短小有趣，反常识'],['财产及其起源','1895','']]},
+
+{n:'卡尔·考茨基',en:'Karl Kautsky',y:'1854–1938',c:'捷克／德国',cat:'第二国际',tag:['正统派','议会道路'],slug:'kautsky',
+ bio:'第二国际时期最具权威的理论家，被称为"马克思主义的教皇"。他主编《新时代》杂志，起草德国社民党爱尔福特纲领；晚年因反对布尔什维克的做法，与列宁展开激烈笔战。',
+ con:['系统整理和传播马克思学说，塑造了一代人对"正统马克思主义"的理解','率先批判伯恩施坦的修正主义','提出议会道路与民主制不可放弃的论点'],
+ w:[['爱尔福特纲领解说','1892',''],['伯恩施坦与社会民主党的纲领','1899',''],['无产阶级专政','1918','与列宁论战的起点']]},
+
+{n:'爱德华·伯恩施坦',en:'Eduard Bernstein',y:'1850–1932',c:'德国',cat:'第二国际',tag:['修正主义','改良'],slug:'bernstein',
+ bio:'恩格斯的遗嘱执行人之一，却在 1890 年代末公开质疑马克思的若干预测，认为资本主义并未走向崩溃，社会主义可以通过民主改良逐步实现，由此引发著名的"修正主义论战"。',
+ con:['提出社会民主主义改良路线的最早系统论证','其问题意识（危机是否必然、中间阶层是否消失）至今仍是争论焦点'],
+ w:[['社会主义的前提和社会民主党的任务','1899','又译《进化的社会主义》']]},
+
+{n:'格奥尔基·普列汉诺夫',en:'Georgi Plekhanov',y:'1856–1918',c:'俄国',cat:'俄国与苏联',tag:['俄国马克思主义之父'],slug:'plekhanov',
+ bio:'俄国马克思主义的开创者，早年从民粹派转向马克思主义，培养了包括列宁在内的一代革命者；1903 年后逐渐倾向孟什维克，与列宁分道扬镳。',
+ con:['把马克思主义系统引入俄国，奠定其哲学阐释框架','对历史中个人作用问题的论述影响深远'],
+ w:[['社会主义与政治斗争','1883',''],['论一元论历史观之发展','1895',''],['论个人在历史上的作用问题','1898','']]},
+
+{n:'罗莎·卢森堡',en:'Rosa Luxemburg',y:'1871–1919',c:'波兰／德国',cat:'第二国际',tag:['群众罢工','民主','资本积累'],slug:'luxemburg',
+ bio:'出身波兰犹太家庭，德国社民党左翼的核心人物。她一生反对改良主义，也反对过度集中的组织方式；一战期间因反战入狱，1919 年 1 月柏林起义失败后被杀害。',
+ con:['以《社会改良还是革命？》系统驳斥修正主义','提出群众罢工理论，强调群众自发行动的创造性','《资本积累论》从非资本主义外围的角度解释资本扩张，被视为帝国主义理论的重要一支','在肯定十月革命的同时警告压制民主的风险'],
+ w:[['社会改良还是革命？','1899','入门首选'],['群众罢工、党和工会','1906',''],['资本积累论','1913','理论难度较高'],['论俄国革命','1918','批评与支持并存'],['狱中书简','1916–18','文学价值极高']]},
+
+{n:'克拉拉·蔡特金',en:'Clara Zetkin',y:'1857–1933',c:'德国',cat:'女性主义',tag:['妇女解放','国际妇女节'],slug:'zetkin',
+ bio:'德国社民党妇女运动领袖，长期主编妇女刊物《平等》。1910 年在哥本哈根提议设立国际妇女节，后成为共产国际执委会成员。',
+ con:['把妇女解放与阶级解放的关系问题带入国际工人运动的核心议程','推动国际妇女节的设立','晚年坚持反法西斯统一战线主张'],
+ w:[['列宁论妇女问题（谈话记录）','1925',''],['反对法西斯主义','1923','']]},
+
+{n:'弗拉基米尔·列宁',en:'V. I. Lenin',y:'1870–1924',c:'俄国',cat:'俄国与苏联',tag:['先锋党','帝国主义','国家'],slug:'lenin',
+ bio:'布尔什维克党创建者，十月革命的领导者，苏维埃俄国首任领导人。他把马克思主义与俄国具体条件结合，形成一整套关于党、国家与革命的理论，深刻影响了二十世纪世界政治。',
+ con:['提出先锋队政党理论，强调职业革命家组织与政治意识的"灌输"','以帝国主义论解释资本主义发展的新阶段，并推导出"薄弱环节"可能率先突破','系统论述无产阶级国家学说','提出民族自决权与东方民族解放同工人运动结合的主张'],
+ w:[['怎么办？','1902','建党纲领'],['国家与革命','1917','最常被引用'],['帝国主义是资本主义的最高阶段','1916',''],['唯物主义和经验批判主义','1909','哲学论战'],['共产主义运动中的"左派"幼稚病','1920','策略论述']]},
+
+{n:'列夫·托洛茨基',en:'Leon Trotsky',y:'1879–1940',c:'俄国',cat:'俄国与苏联',tag:['不断革命','官僚化批判'],slug:'trotsky',
+ bio:'十月革命的主要组织者之一、红军创建者。1920 年代末在党内斗争中失败，被驱逐出境，流亡期间创建第四国际，1940 年在墨西哥遇刺身亡。他的文笔在革命者中罕有其匹。',
+ con:['提出并发展"不断革命论"，论证落后国家的革命可能越过资产阶级阶段','系统分析苏联的官僚化问题，提出"堕落的工人国家"这一有争议的判断','《俄国革命史》被公认为一流的历史写作'],
+ w:[['不断革命论','1930',''],['俄国革命史','1930–32','史学名作'],['被背叛的革命','1936','对苏联的批判性分析'],['我的生平','1930','自传'],['过渡纲领','1938','']]},
+
+{n:'尼古拉·布哈林',en:'Nikolai Bukharin',y:'1888–1938',c:'俄国',cat:'俄国与苏联',tag:['新经济政策','历史唯物主义'],slug:'bukharin',
+ bio:'布尔什维克主要理论家之一，曾被列宁称为"党的最宝贵的理论家"。他支持新经济政策下的渐进工业化路线，1938 年在大清洗中被处决，1988 年获平反。',
+ con:['关于新经济政策与农民问题的论述，是社会主义经济路线争论的重要一方','《共产主义 ABC》曾是各国共产党最流行的普及读物'],
+ w:[['共产主义 ABC','1919','与普列奥布拉任斯基合著'],['历史唯物主义理论','1921',''],['过渡时期经济学','1920','']]},
+
+{n:'亚历山德拉·柯伦泰',en:'Alexandra Kollontai',y:'1872–1952',c:'俄国',cat:'女性主义',tag:['妇女解放','工人反对派'],slug:'kollontai',
+ bio:'苏俄首任社会福利人民委员，世界上最早的女性驻外大使之一。她关注婚姻、家庭与两性关系的社会改造，观点在当时极具争议。',
+ con:['推动早期苏俄的婚姻家庭立法与妇女福利政策','提出家务劳动社会化的主张','作为"工人反对派"成员，早期即对党内官僚化提出批评'],
+ w:[['新妇女论','1918',''],['伟大的爱','1923','小说'],['妇女劳动力的社会状况','1909','']]},
+
+{n:'安东尼奥·葛兰西',en:'Antonio Gramsci',y:'1891–1937',c:'意大利',cat:'西方马克思主义',tag:['文化领导权','有机知识分子','市民社会'],slug:'gramsci',
+ bio:'意大利共产党创始人之一，1926 年被法西斯政权逮捕。他在狱中写下三十余册笔记，成为二十世纪最具影响力的政治理论文本之一。',
+ con:['提出"文化领导权"（霸权）概念：统治不仅靠强制，更靠被统治者的同意','区分"运动战"与"阵地战"，解释为何西方发达社会的变革路径不同于俄国','提出"有机知识分子"概念，重新定义知识分子与阶级的关系','其思想深刻影响了文化研究、后殖民理论与拉美左翼实践'],
+ w:[['狱中札记','1929–35','片段式，可选读'],['狱中书简','1926–37','个人性强，感人'],['南方问题','1926','']]},
+
+{n:'格奥尔格·卢卡奇',en:'György Lukács',y:'1885–1971',c:'匈牙利',cat:'西方马克思主义',tag:['物化','总体性'],slug:'lukacs',
+ bio:'匈牙利哲学家与文学理论家。1923 年的《历史与阶级意识》被视为西方马克思主义的开山之作，出版后即遭共产国际批判，他本人也多次公开自我批评，但该书的影响一直延续。',
+ con:['提出"物化"概念，将马克思的商品拜物教分析与韦伯的合理化理论结合','强调"总体性"是马克思主义方法的核心','在文学理论上提出现实主义与典型性理论'],
+ w:[['历史与阶级意识','1923','难度较高但极重要'],['青年黑格尔','1948',''],['小说理论','1916','早期，写于转向前']]},
+
+{n:'瓦尔特·本雅明',en:'Walter Benjamin',y:'1892–1940',c:'德国',cat:'西方马克思主义',tag:['机械复制','历史哲学'],slug:'benjamin',
+ bio:'游走于马克思主义、犹太神秘主义与文学批评之间的思想家。1940 年逃避纳粹途中在西班牙边境去世，未完成的《拱廊街计划》留下大量残篇。',
+ con:['提出"灵光"（aura）的消逝，开创技术媒介与艺术关系的研究','《历史哲学论纲》以"历史天使"的形象重构了进步观念的批判'],
+ w:[['机械复制时代的艺术作品','1936','媒介研究必读'],['历史哲学论纲','1940','短，但极密'],['单向街','1928','散文体']]},
+
+{n:'西奥多·阿多诺',en:'Theodor Adorno',y:'1903–1969',c:'德国',cat:'西方马克思主义',tag:['文化工业','否定辩证法'],slug:'adorno',
+ bio:'法兰克福学派核心人物，同时是音乐学家。纳粹上台后流亡美国，战后返回法兰克福重建社会研究所。他的写作风格晦涩而精密，对大众文化持强烈批判态度。',
+ con:['与霍克海默合著《启蒙辩证法》，提出启蒙理性自我毁灭的悖论','提出"文化工业"概念，分析标准化文化产品对意识的塑造','以《否定辩证法》拒绝任何形式的体系化与同一性思维'],
+ w:[['启蒙辩证法','1947','与霍克海默合著'],['否定辩证法','1966','难度很高'],['最低限度的道德','1951','格言体，可读性较好']]},
+
+{n:'赫伯特·马尔库塞',en:'Herbert Marcuse',y:'1898–1979',c:'德国／美国',cat:'西方马克思主义',tag:['单向度','解放'],slug:'marcuse',
+ bio:'法兰克福学派成员中最"入世"的一位，被 1960 年代欧美学生运动奉为精神导师。',
+ con:['提出"单向度的人"，描述发达工业社会如何以富裕消解批判意识','尝试把弗洛伊德的本能理论与马克思的解放理论结合','关注学生、少数族裔等"边缘力量"的变革潜能'],
+ w:[['单向度的人','1964','代表作'],['爱欲与文明','1955',''],['理性与革命','1941','论黑格尔']]},
+
+{n:'埃里希·弗洛姆',en:'Erich Fromm',y:'1900–1980',c:'德国／美国',cat:'西方马克思主义',tag:['社会心理','人道主义'],slug:'fromm',
+ bio:'精神分析学家与社会思想家，试图打通弗洛伊德与马克思，探讨社会结构如何塑造人的性格。他的作品面向大众，销量极大。',
+ con:['提出"社会性格"概念，分析法西斯主义的心理基础','以"人道主义的马克思主义"重读马克思早期手稿，强调异化问题'],
+ w:[['逃避自由','1941','代表作'],['马克思关于人的概念','1961',''],['爱的艺术','1956','最畅销的一本']]},
+
+{n:'让-保罗·萨特',en:'Jean-Paul Sartre',y:'1905–1980',c:'法国',cat:'西方马克思主义',tag:['存在主义','介入'],slug:'sartre',
+ bio:'存在主义哲学家、小说家、剧作家，1964 年拒领诺贝尔文学奖。战后长期尝试调和存在主义与马克思主义，并深度介入阿尔及利亚战争、越战与 1968 年运动。',
+ con:['提出存在主义可以补充马克思主义的人学空白','《辩证理性批判》试图重建从个体实践到群体历史的中介环节','树立了"介入的知识分子"典范'],
+ w:[['辩证理性批判','1960','篇幅浩大'],['存在主义是一种人道主义','1946','短小易读'],['为什么写作','1947','']]},
+
+{n:'路易·阿尔都塞',en:'Louis Althusser',y:'1918–1990',c:'法国',cat:'西方马克思主义',tag:['认识论断裂','意识形态国家机器','多元决定'],slug:'althusser',
+ bio:'法国哲学家，长期任教于巴黎高师。他反对人道主义式的马克思解读，主张马克思创立的是一门"科学"。',
+ con:['提出"认识论断裂"，区分早期人道主义马克思与成熟期科学马克思（此说争议极大）','提出"多元决定"概念，修正简单的经济决定论','《意识形态和意识形态国家机器》影响了整个文化研究领域'],
+ w:[['保卫马克思','1965',''],['读《资本论》','1965','合著'],['意识形态和意识形态国家机器','1970','单篇，必读']]},
+
+{n:'欧内斯特·曼德尔',en:'Ernest Mandel',y:'1923–1995',c:'比利时',cat:'西方马克思主义',tag:['长波理论','晚期资本主义'],slug:'mandel',
+ bio:'第四国际主要理论家，同时是受主流学界尊重的经济学家。他在二战期间参与抵抗运动，曾两次被捕。',
+ con:['以"长波理论"解释资本主义发展的周期性节奏','《晚期资本主义》成为分析战后繁荣与转折的重要文本','《马克思主义经济学》长期作为各国左翼的经济学教材'],
+ w:[['马克思主义经济学','1962','系统教材'],['晚期资本主义','1972',''],['论马克思主义经济学','1967','']]},
+
+{n:'埃里克·霍布斯鲍姆',en:'Eric Hobsbawm',y:'1917–2012',c:'英国',cat:'史学与文化',tag:['长十九世纪','短二十世纪'],slug:'hobsbawm',
+ bio:'英国马克思主义史学派代表人物，二十世纪最有影响力的历史学家之一。他的"年代四部曲"以宏大而清晰的笔法写出近代世界史，读者远远超出学界。',
+ con:['提出"漫长的十九世纪"与"短暂的二十世纪"分期框架','开创"传统的发明"这一被广泛借用的概念','在民族主义、劳工史、社会运动史领域均有奠基性研究'],
+ w:[['革命的年代 1789–1848','1962','四部曲之一'],['资本的年代 1848–1875','1975',''],['帝国的年代 1875–1914','1987',''],['极端的年代 1914–1991','1994','最受欢迎的一本']]},
+
+{n:'E. P. 汤普森',en:'E. P. Thompson',y:'1924–1993',c:'英国',cat:'史学与文化',tag:['自下而上的历史','阶级形成'],slug:'thompson',
+ bio:'英国社会史家、反核运动活动家。1956 年脱离共产党后成为新左派核心人物，主张历史应从普通人的经验出发书写。',
+ con:['《英国工人阶级的形成》确立"阶级是一种历史关系而非结构位置"的观点','以"道德经济"概念解释前工业时代民众抗争的逻辑','《理论的贫困》对阿尔都塞式结构主义提出猛烈批评'],
+ w:[['英国工人阶级的形成','1963','社会史里程碑'],['共有的习惯','1991',''],['理论的贫困','1978','论战之作']]},
+
+{n:'雷蒙·威廉斯',en:'Raymond Williams',y:'1921–1988',c:'英国',cat:'史学与文化',tag:['文化唯物主义','情感结构'],slug:'williams',
+ bio:'威尔士矿工之子，剑桥教授，英国文化研究的奠基人之一。他坚持"文化是整体的生活方式"，反对把文化仅仅视为上层建筑的附属物。',
+ con:['创立"文化唯物主义"研究路径','提出"情感结构"概念，捕捉尚未定型的集体经验','《关键词》梳理现代社会核心概念的历史演变，成为常备工具书'],
+ w:[['文化与社会','1958',''],['漫长的革命','1961',''],['关键词','1976','工具书，好查好读'],['马克思主义与文学','1977','']]},
+
+{n:'萨米尔·阿明',en:'Samir Amin',y:'1931–2018',c:'埃及／塞内加尔',cat:'第三世界',tag:['依附理论','脱钩','中心—外围'],slug:'amin',
+ bio:'埃及裔经济学家，长期在非洲工作，是依附理论与世界体系论的主要代表之一。他从南方国家的立场质疑"发展"这一概念本身。',
+ con:['提出"不平等发展"与中心—外围结构分析','主张外围国家应与全球资本主义体系"脱钩"，走自主发展道路','晚年提出新型国际主义构想'],
+ w:[['不平等的发展','1973',''],['世界规模的积累','1970',''],['帝国主义与不平等发展','1976','']]},
+
+{n:'何塞·卡洛斯·马里亚特吉',en:'José Carlos Mariátegui',y:'1894–1930',c:'秘鲁',cat:'第三世界',tag:['拉美本土化','原住民问题'],slug:'mariategui',
+ bio:'秘鲁记者、思想家，被称为"拉美马克思主义之父"。他体弱多病，仅活了三十五岁，却奠定了拉美左翼独立思考的传统——反对把欧洲模式原样搬来。',
+ con:['把印第安原住民的公社传统视为社会主义的本土基础，而非需要清除的落后残余','提出土地问题是秘鲁一切社会问题的核心','创办《美洲手稿》杂志，影响整整一代拉美知识分子'],
+ w:[['关于秘鲁国情的七篇论文','1928','拉美马克思主义奠基作']]},
+
+{n:'切·格瓦拉',en:'Che Guevara',y:'1928–1967',c:'阿根廷／古巴',cat:'第三世界',tag:['游击战','新人','国际主义'],slug:'guevara',
+ bio:'阿根廷医生，古巴革命的核心领导人之一，后赴刚果和玻利维亚继续从事游击活动，1967 年在玻利维亚被俘遇害。其形象成为二十世纪最广为流传的政治符号。',
+ con:['系统总结游击战争的经验（"焦点论"，后世评价分歧很大）','提出"社会主义新人"构想，强调道德激励优于物质激励','在国际主义实践上走得极远'],
+ w:[['游击战','1961',''],['社会主义和古巴的人','1965','论"新人"'],['摩托日记','1952–53','青年时期旅行记']]},
+
+{n:'W.E.B. 杜波依斯',en:'W. E. B. Du Bois',y:'1868–1963',c:'美国／加纳',cat:'第三世界',tag:['种族与阶级','双重意识'],slug:'dubois',
+ bio:'首位获哈佛博士学位的非裔美国人，社会学家、史学家、泛非主义运动领袖。晚年加入美国共产党并移居加纳，逝于阿克拉。',
+ con:['提出"双重意识"概念，描述黑人在美国社会中的分裂性自我认知','《美国的黑人重建》以马克思主义视角重写内战后历史，颠覆了当时的主流叙述','推动泛非主义运动，把种族问题置于全球资本主义结构中理解'],
+ w:[['黑人的灵魂','1903','散文经典'],['美国的黑人重建','1935','史学重构']]},
+
+{n:'贝尔·胡克斯',en:'bell hooks',y:'1952–2021',c:'美国',cat:'女性主义',tag:['交叉性','父权制','教育'],slug:'hooks',
+ bio:'美国作家、女性主义理论家、教育者（其笔名坚持全部小写）。她把种族、性别、阶级三条线索编织在一起分析压迫结构，文字平实，面向普通读者。',
+ con:['系统批评主流女性主义忽视黑人与劳动阶级女性的经验','提出整体性的压迫结构分析框架','在教育领域倡导课堂应成为解放实践的场所'],
+ w:[['我不是女人吗？','1981',''],['女性主义理论：从边缘到中心','1984',''],['教学越界','1994','']]},
+
+{n:'李大钊',y:'1889–1927',c:'中国',cat:'中国',tag:['唯物史观','青春','庶民的胜利'],slug:'lidazhao',
+ bio:'中国最早系统传播马克思主义的知识分子之一，北京大学教授兼图书馆主任。1927 年在北京被军阀杀害，年仅三十八岁。',
+ con:['1918–19 年发表《庶民的胜利》《我的马克思主义观》，首次在中国较完整介绍唯物史观与剩余价值学说','推动马克思学说研究会成立，培养了早期一批青年','参与中国共产党的创建'],
+ w:[['庶民的胜利','1918',''],['我的马克思主义观','1919','系统介绍'],['青春','1916','散文名篇']]},
+
+{n:'陈独秀',y:'1879–1942',c:'中国',cat:'中国',tag:['新青年','民主与科学'],slug:'chenduxiu',
+ bio:'《新青年》创办人，新文化运动主将，中国共产党首任总书记。1927 年后离开领导岗位，其后期思想经历多次转变，晚年在四川江津去世。',
+ con:['以《新青年》推动思想启蒙，提出"德先生"与"赛先生"','参与创建中国共产党并主持早期工作','其一生的思想转折是研究中国近代思想史的重要案例'],
+ w:[['敬告青年','1915',''],['文学革命论','1917',''],['告全党同志书','1929','']]},
+
+{n:'瞿秋白',y:'1899–1935',c:'中国',cat:'中国',tag:['文艺','翻译','俄国见闻'],slug:'quqiubai',
+ bio:'早期中共领导人之一，同时是翻译家与文艺理论家。他是最早赴苏俄实地采访的中国记者之一，1935 年在福建长汀就义。',
+ con:['大量翻译介绍苏俄文艺理论与马克思主义文献','推动文艺大众化与汉字拉丁化讨论','《饿乡纪程》《赤都心史》记录了革命初期俄国的真实景象'],
+ w:[['饿乡纪程','1921','旅俄见闻'],['赤都心史','1921',''],['多余的话','1935','极坦率的自省']]},
+
+{n:'毛泽东',y:'1893–1976',c:'中国',cat:'中国',tag:['实事求是','矛盾论','农民问题'],slug:'maozedong',
+ bio:'中国共产党和中华人民共和国的主要缔造者。他将马克思主义与中国的农民社会和革命战争条件相结合，形成了毛泽东思想。其晚年的一些理论与实践，在后来的历史决议中有明确评价。',
+ con:['提出农村包围城市、武装夺取政权的革命道路','《实践论》《矛盾论》从哲学层面总结中国革命经验','提出实事求是的思想路线与群众路线的工作方法'],
+ w:[['湖南农民运动考察报告','1927',''],['实践论','1937','哲学代表作'],['矛盾论','1937',''],['论持久战','1938','战略分析典范'],['在延安文艺座谈会上的讲话','1942','']]},
+
+{n:'幸德秋水',en:'Kōtoku Shūsui',y:'1871–1911',c:'日本',cat:'第三世界',tag:['东亚早期传播','反战'],slug:'kotoku',
+ bio:'日本早期社会主义者、记者。他与堺利彦最早把《共产党宣言》译成日文，这个日译本又成为中文早期译本的重要参考来源之一。1911 年在"大逆事件"中被处死。',
+ con:['与堺利彦合译《共产党宣言》日文版（1904），影响了整个东亚的传播链条','以《廿世纪之怪物帝国主义》较早提出对帝国主义的系统批判','在日俄战争期间坚持反战立场'],
+ w:[['廿世纪之怪物帝国主义','1901',''],['社会主义神髓','1903','曾有中译本流传']]}
+];
+
+/* —— 概念词典 —— */
+const GROUPS = ['全部','政治经济学','唯物史观','政治与组织','文化与意识形态','世界体系','性别与种族'];
+
+const CONCEPTS = [
+{term:'异化',en:'Alienation',g:'唯物史观',
+ one:'劳动者在资本主义生产中与自己的劳动产品、劳动过程、类本质及他人相互疏离、彼此对立的状态。',
+ detail:'马克思在《1844年经济学哲学手稿》中提出四重异化：工人与其产品异化（产品越丰富，工人越贫穷）、与劳动过程异化（劳动成为外在于己的强制）、与"类本质"异化（自由自觉的创造性活动被贬低为谋生手段），以及人与人之间的异化。这一概念因手稿 1932 年才公开出版而长期不为人知，二十世纪中叶被卢卡奇、弗洛姆重新激活，用于分析消费社会与官僚制度对人的扭曲，也因此引发了"青年马克思与老年马克思是否连续"的长期争论。',
+ work:['1844年经济学哲学手稿','写于1844，1932年首次公开发表'],people:['marx','fromm','lukacs']},
+{term:'商品拜物教',en:'Commodity Fetishism',g:'政治经济学',
+ one:'人与人之间的社会关系被物与物之间的关系所遮蔽，商品仿佛天然具有价值的假象。',
+ detail:'《资本论》第一卷第一章提出：商品的价值本是凝结其中的社会劳动，是人与人关系的产物，却表现为商品自身的自然属性，就像宗教中人造的神反过来支配人一样。市场上呈现的只是"一双鞋值多少钱"这样的物与物的比例，背后的劳动关系被彻底抹去。这种"社会关系被颠倒为物的属性"的洞察，被卢卡奇发展为物化理论，成为二十世纪文化批判最重要的出发点之一。',
+ work:['资本论 第一卷','1867'],people:['marx','lukacs']},
+{term:'剩余价值',en:'Surplus Value',g:'政治经济学',
+ one:'工人创造的价值超出其劳动力自身价值（工资）的部分，被资本家无偿占有。',
+ detail:'马克思区分"劳动"与"劳动力"：资本家购买的是劳动力这一特殊商品，其价值等于维持劳动者生存与再生产所需的社会必要劳动时间；但劳动力在使用过程中创造的价值往往超出这一部分，多出的即剩余价值，构成利润、利息、地租的共同来源。延长工作日获得的是绝对剩余价值，提高生产率、缩短必要劳动时间获得的是相对剩余价值。这一区分被认为解决了古典政治经济学未能解释的"等价交换何以产生利润"的难题。',
+ work:['资本论 第一卷','1867'],people:['marx']},
+{term:'劳动价值论',en:'Labour Theory of Value',g:'政治经济学',
+ one:'商品的价值量由生产它所耗费的社会必要劳动时间决定。',
+ detail:'该学说源自斯密与李嘉图，马克思在批判继承的基础上加以改造：他区分了创造使用价值的具体劳动与形成价值的抽象劳动，并强调决定价值的不是个别劳动时间，而是"社会必要劳动时间"——在现有社会平均生产条件下所需的时间。由此，技术进步会降低单位商品价值，勤劳的落后生产者也无法凭多花时间换来更高价值。劳动价值论是剩余价值理论的前提，也是后世经济学争论最激烈的战场之一。',
+ work:['资本论 第一卷','1867'],people:['marx','mandel']},
+{term:'资本的有机构成',en:'Organic Composition of Capital',g:'政治经济学',
+ one:'不变资本（机器原料）与可变资本（劳动力）之间的比例，反映生产技术水平。',
+ detail:'马克思用不变资本 c 与可变资本 v 的比例衡量资本构成。竞争迫使资本家不断投资机器以提高生产率，于是 c 相对 v 持续上升，即有机构成提高。由于剩余价值只由可变资本所雇用的活劳动创造，这一趋势意味着投入同样总资本所能榨取的剩余价值相对减少，从而推导出利润率趋向下降的规律。这一链条是马克思危机理论的核心，也是后世讨论自动化、人工智能是否动摇资本主义根基的理论起点。',
+ work:['资本论 第三卷','1894'],people:['marx','mandel']},
+{term:'利润率趋向下降',en:'Tendency of the Rate of Profit to Fall',g:'政治经济学',
+ one:'随着资本有机构成提高，平均利润率有长期下降的趋势，构成危机的内在根源。',
+ detail:'马克思在《资本论》第三卷提出这一"规律"时特意加上"趋向"二字，并列举了若干反作用因素：提高剥削率、压低工资、廉价原料、对外扩张、资本贬值等。因此它不是宿命式的崩溃预言，而是描述一种持续存在的压力，解释了为何资本必须不断向外扩张、不断毁灭旧资本才能重启积累。二十世纪以来围绕这一规律是否成立、能否用统计数据验证，形成了规模庞大的争论文献。',
+ work:['资本论 第三卷','1894'],people:['marx','mandel']},
+{term:'生产方式',en:'Mode of Production',g:'唯物史观',
+ one:'特定历史阶段中生产力与生产关系相结合的方式，是划分社会形态的基本单位。',
+ detail:'马克思用"生产方式"指称一个社会如何组织生产：谁占有生产资料、劳动如何被组织、剩余如何被榨取和分配。原始公社制、奴隶制、封建制、资本主义与共产主义常被表述为依次更替的序列，但这种阶段论在研究亚非拉历史时屡受质疑，马克思本人晚年谈到"亚细亚生产方式"和俄国农村公社时也留有余地。理解生产方式是把握阶级、剥削与社会变迁的基础。',
+ work:['政治经济学批判·序言','1859'],people:['marx']},
+{term:'历史唯物主义',en:'Historical Materialism',g:'唯物史观',
+ one:'认为物质生产方式是社会存在与历史变迁最终决定力量的方法论。',
+ detail:'马克思在《政治经济学批判·序言》中作了最凝练的概括：人们在生产中形成不以其意志为转移的生产关系，其总和构成社会的经济结构，法律、政治与意识形态的上层建筑建立其上；生产力发展到一定阶段会与既有生产关系发生矛盾，社会革命的时代于是到来。这一框架经恩格斯、普列汉诺夫系统化后成为解释历史的核心方法，但如何避免把它简化为机械的经济决定论，也是此后一百多年反复讨论的问题。',
+ work:['德意志意识形态','写于1845–46，后世整理出版'],people:['marx','engels','plekhanov']},
+{term:'经济基础与上层建筑',en:'Base and Superstructure',g:'唯物史观',
+ one:'生产关系的总和构成社会的经济基础，法律、政治与意识形态等则是建立其上的上层建筑。',
+ detail:'这一建筑学比喻出自《政治经济学批判·序言》，用于说明社会不同层面之间的因果关系：经济基础的变化最终会引起上层建筑的相应变革。但恩格斯晚年多次强调上层建筑并非被动反映，也会反作用于基础，历史是无数意志相互冲突的合力。葛兰西以市民社会概念、阿尔都塞以"多元决定"和"最后一级的决定作用"重新阐释这一关系，威廉斯则干脆主张放弃这个过于僵硬的空间比喻。',
+ work:['政治经济学批判·序言','1859'],people:['marx','gramsci','althusser','williams']},
+{term:'意识形态',en:'Ideology',g:'文化与意识形态',
+ one:'反映特定阶级利益、通常掩盖真实社会关系的观念体系。',
+ detail:'《德意志意识形态》提出，统治阶级的思想在每个时代都是占统治地位的思想，意识形态往往把特殊利益说成普遍利益，是一种如同"照相机暗箱"般颠倒的意识。二十世纪，葛兰西以文化领导权说明意识形态如何以"常识"的形式被自愿接受，阿尔都塞则主张意识形态不是虚假观念而是个人与其现实生存条件之间"想象性关系"的表述，是主体被建构的机制。概念由此从贬义的"错误"，转变为中性的社会分析工具。',
+ work:['德意志意识形态','写于1845–46'],people:['marx','engels','gramsci','althusser']},
+{term:'阶级斗争',en:'Class Struggle',g:'唯物史观',
+ one:'因生产资料占有关系不同而产生的对立阶级之间争夺利益与权力的斗争。',
+ detail:'《共产党宣言》开篇即称至今一切社会的历史都是阶级斗争的历史。自由民与奴隶、贵族与平民、领主与农奴、资产阶级与无产阶级之间的对抗，推动了生产方式的更替。在资本主义社会，围绕工资、工时、劳动条件与生产资料所有权展开的斗争，被视为通向社会变革的基本动力。需要注意的是，马克思并未把阶级简单等同于收入高低，而是以在生产关系中的位置来界定。',
+ work:['共产党宣言','1848'],people:['marx','engels','lenin']},
+{term:'阶级形成',en:'Class Formation',g:'唯物史观',
+ one:'阶级不是一个既成的结构位置，而是人们在共同经历中逐渐意识到共同利益的历史过程。',
+ detail:'汤普森在《英国工人阶级的形成》序言中写道：阶级是一种历史关系，是发生的事情而非存在的东西。他反对把阶级还原为统计学上的收入分层，也反对从生产关系直接推演出阶级意识，而主张考察工匠传统、卫理公会、宪章运动等具体经验如何让分散的劳动者把自己认同为"我们"。这一"自下而上写历史"的取向深刻影响了社会史、劳工史与文化研究，也构成对结构主义马克思主义的正面挑战。',
+ work:['英国工人阶级的形成','1963'],people:['thompson','hobsbawm']},
+{term:'无产阶级专政',en:'Dictatorship of the Proletariat',g:'政治与组织',
+ one:'从资本主义过渡到共产主义时期由工人阶级掌握国家权力的政治形式。',
+ detail:'马克思在《哥达纲领批判》中提出，在资本主义与共产主义社会之间有一个革命转变时期，与之相适应的国家只能是无产阶级的革命专政。他心目中的原型是巴黎公社：普选产生并可随时罢免的代表、取消常备军、公职人员只领工人工资。列宁在《国家与革命》中据此论证国家的阶级性质，而考茨基、卢森堡则强调没有普遍民主与言论自由的专政会走向少数人统治。这一概念的实践与争议贯穿了整个二十世纪。',
+ work:['哥达纲领批判','1875'],people:['marx','lenin','kautsky','luxemburg']},
+{term:'先锋队政党',en:'Vanguard Party',g:'政治与组织',
+ one:'由职业革命家组成、为工人阶级提供政治意识与组织领导的高度集中的政党。',
+ detail:'列宁在《怎么办？》中提出，工人自发的斗争只能产生争取改善待遇的"工联主义意识"，社会主义理论必须由掌握科学知识的革命者从外部"灌输"进工人运动；在沙皇专制下，松散的群众性组织无法生存，必须建立以职业革命家为骨干、按民主集中制运作的严密政党。这一模式在夺取政权上极为有效，却也长期引发批评：卢森堡当年就警告，过度集中会以党代替阶级、以中央委员会代替党。',
+ work:['怎么办？','1902'],people:['lenin','luxemburg']},
+{term:'群众罢工',en:'Mass Strike',g:'政治与组织',
+ one:'由群众自发发动、经济要求与政治要求交织展开的大规模罢工，被视为革命的实际学校。',
+ detail:'卢森堡总结 1905 年俄国革命经验后指出，群众罢工不是可以由党随意"决定"发动的技术手段，而是特定历史条件下自然涌现的运动形式；它在经济斗争与政治斗争之间来回转化，群众正是在这一过程中获得组织能力和政治意识。据此她既反对工会官僚对罢工的抑制，也反对把革命简化为党中央的谋划。这一论述是理解自发性与组织性关系的经典文本。',
+ work:['群众罢工、党和工会','1906'],people:['luxemburg']},
+{term:'不断革命论',en:'Permanent Revolution',g:'政治与组织',
+ one:'落后国家的民主革命可以由无产阶级领导并不间断地转变为社会主义革命。',
+ detail:'托洛茨基根据俄国"混合发展"的特点提出：在后发国家，资产阶级过于软弱、与地主和外国资本纠缠过深，无力完成土地改革与民主化任务，这些任务只能由无产阶级联合农民来完成；而一旦掌权，工人阶级不可能停在资产阶级民主的界限内，革命必然连续推进，并且只有在国际范围内才能最终完成。这一理论与"一国建成社会主义"的主张构成尖锐对立，也影响了后来对第三世界革命的分析。',
+ work:['不断革命论','1930'],people:['trotsky']},
+{term:'帝国主义',en:'Imperialism',g:'世界体系',
+ one:'垄断资本主义阶段，金融资本对外扩张并瓜分世界的经济政治体系。',
+ detail:'列宁概括了帝国主义的五个特征：生产与资本集中形成垄断、银行资本与工业资本融合为金融资本、资本输出取代商品输出成为主导、国际垄断同盟瓜分市场、列强瓜分完毕全球领土。由此他推论帝国主义是"垂死的资本主义"，且发展不平衡使革命可能在体系的薄弱环节率先爆发。此前霍布森、希法亭、卢森堡、幸德秋水已从不同角度提出相关分析，此后依附理论与世界体系论则把重心转向被支配一方的结构处境。',
+ work:['帝国主义是资本主义的最高阶段','1916'],people:['lenin','luxemburg','kotoku']},
+{term:'依附理论',en:'Dependency Theory',g:'世界体系',
+ one:'外围国家的不发达不是发展的起点，而是中心国家发展所生产出来的结果。',
+ detail:'普雷维什、弗兰克、卡多佐与萨米尔·阿明等人指出，世界经济长期形成中心—外围的结构性分工：外围提供原料与廉价劳动力，中心垄断技术、金融与高附加值环节，贸易条件持续恶化使剩余不断向中心转移。因此"落后国家只要照搬现代化道路就能追上"的假设并不成立。阿明由此主张外围应与全球体系"脱钩"，走自主发展道路；沃勒斯坦则把这一洞察扩展为世界体系论。',
+ work:['不平等的发展','1973'],people:['amin','mariategui']},
+{term:'文化领导权（霸权）',en:'Hegemony',g:'文化与意识形态',
+ one:'统治阶级不仅依靠国家强制力，更通过赢得被统治者在文化与道德层面的"同意"来维持统治。',
+ detail:'葛兰西在《狱中札记》中提出，在市民社会发达的西方，学校、教会、媒体、工会与日常文化才是霸权运作的主要场所：统治阶级的世界观通过这些渠道被普通人当作"常识"接受，统治因而显得自然而然、无需时时诉诸暴力。因此被统治阶级要争取变革，必须先在文化领域建立自己的"反霸权"，通过漫长的阵地战积累领导权。这一概念深刻影响了文化研究、后殖民理论与拉美左翼实践。',
+ work:['狱中札记','1929–35'],people:['gramsci']},
+{term:'阵地战与运动战',en:'War of Position / War of Manoeuvre',g:'政治与组织',
+ one:'在市民社会薄弱处可迅速夺权（运动战），在其发达处则需长期争夺文化与制度阵地（阵地战）。',
+ detail:'葛兰西借用军事比喻解释为何十月革命的模式无法在西欧复制：沙俄国家庞大而市民社会原始，一击即溃；而在西方，国家背后是学校、政党、教会、报刊构成的层层"堑壕与堡垒"，正面强攻必然失败。因此西方的变革必须采取阵地战形态，在教育、文化、日常生活中长期建设反霸权与新的历史集团。这一区分被广泛用于讨论社会运动策略，也常被批评为为无限期推迟夺权提供借口。',
+ work:['狱中札记','1929–35'],people:['gramsci']},
+{term:'有机知识分子',en:'Organic Intellectuals',g:'文化与意识形态',
+ one:'与特定阶级的生产实践和政治诉求紧密结合、为其提供文化与理论表达的知识分子群体。',
+ detail:'葛兰西区分"传统知识分子"（教士、学者等自认为超然独立、实则依附旧统治集团的群体）与"有机知识分子"——后者从新兴阶级内部生长出来，把该阶级分散零碎的经验组织成系统的世界观与政治方案。工会干部、党的宣传员、进步记者、技术人员都可能是有机知识分子。他还提出"所有人都是知识分子，但并非所有人都承担知识分子的社会职能"，把文化能力视为一种可被组织的政治资源。',
+ work:['狱中札记','1929–35'],people:['gramsci']},
+{term:'意识形态国家机器',en:'Ideological State Apparatuses',g:'文化与意识形态',
+ one:'学校、家庭、教会、媒体等通过意识形态而非暴力再生产统治关系的机构。',
+ detail:'阿尔都塞区分以暴力为主的"镇压性国家机器"（军队、警察、法庭）与以意识形态为主的"意识形态国家机器"，认为发达资本主义社会中学校已取代教会成为最重要的一环，它在传授技能的同时也传授服从规则。他进而提出著名的"询唤"机制：意识形态像警察在街上喊"喂，说的就是你"一样，把个体转化为自认自由的"主体"。这篇短文影响了电影理论、文化研究与教育社会学。',
+ work:['意识形态和意识形态国家机器','1970'],people:['althusser']},
+{term:'认识论断裂',en:'Epistemological Break',g:'唯物史观',
+ one:'马克思思想在 1845 年前后发生质变，从人道主义哲学转向历史科学。',
+ detail:'阿尔都塞借用巴什拉的概念，主张《1844年手稿》时期以"人的本质""异化"为核心的马克思仍属费尔巴哈式人本学，而从《关于费尔巴哈的提纲》与《德意志意识形态》起，马克思创立了一门以生产方式、社会形态等无主体概念为工具的新科学。这一断代论为反对当时流行的人道主义马克思主义提供了武器，但争议极大：许多学者认为异化问题在《大纲》与《资本论》中依然清晰可见。',
+ work:['保卫马克思','1965'],people:['althusser']},
+{term:'多元决定',en:'Overdetermination',g:'唯物史观',
+ one:'社会矛盾总是由多重因素共同构成，经济只在"最后一级"起决定作用。',
+ detail:'阿尔都塞借用弗洛伊德的术语指出，现实中的革命形势从来不是纯粹的经济矛盾爆发，而是政治、文化、国际环境、历史遗留等多重矛盾在特定节点上的"凝聚"——俄国革命的爆发正是农奴制残余、落后工业、战争失败与知识分子传统叠加的结果。他由此拒绝把上层建筑视为经济的简单反映，同时又保留经济在最后一级的决定性，形成一种"结构因果性"的解释模型。',
+ work:['保卫马克思','1965'],people:['althusser']},
+{term:'物化',en:'Reification',g:'文化与意识形态',
+ one:'人与人之间原本流动的社会关系被固化、呈现为可计算可交易的"物"的属性。',
+ detail:'卢卡奇在《历史与阶级意识》中把马克思对商品拜物教的分析扩展为一种普遍社会现象：不仅劳动产品，连人的能力、时间乃至人际关系本身都被抽象为可量化交换的对象，人逐渐以旁观者姿态对待自己的生活；科层制的精密分工与实证科学的专门化，则在思想层面把这种碎片化固定下来。物化理论融合了马克思的政治经济学批判与韦伯的合理化理论，是法兰克福学派与后来一切文化批判的直接源头。',
+ work:['历史与阶级意识','1923'],people:['lukacs','adorno']},
+{term:'总体性',en:'Totality',g:'唯物史观',
+ one:'主张必须把社会各局部现象放回其内在关联的整体结构中理解，而非孤立地分析。',
+ detail:'卢卡奇认为，资产阶级学术把经济、法律、文化切割为互不相关的专门学科，这本身就是物化思维的表现；马克思主义方法论的独特优势不在于某个具体结论，而在于坚持总体性视角，把具体现象放回资本主义生产方式的整体运动中把握。他进一步提出，只有无产阶级因其在生产中的特殊位置，才可能获得这种总体性认识，成为"历史的主体—客体"——这一带有黑格尔色彩的论断也是全书最受争议之处。',
+ work:['历史与阶级意识','1923'],people:['lukacs']},
+{term:'文化工业',en:'Culture Industry',g:'文化与意识形态',
+ one:'按工业流程标准化生产的大众文化产品，以娱乐的形式再生产顺从意识。',
+ detail:'阿多诺与霍克海默在《启蒙辩证法》中刻意用"文化工业"取代"大众文化"，以强调这些产品并非来自大众，而是自上而下按利润逻辑批量制造的。电影、流行音乐与广播提供高度可预期的公式化快感，让疲惫的劳动者在闲暇中继续被规训，甚至连反叛姿态也被包装成商品出售。这一分析常被批评低估了受众的能动性，但在算法推荐主导内容生产的今天，重新获得了大量引用。',
+ work:['启蒙辩证法','1947'],people:['adorno','benjamin']},
+{term:'灵光（机械复制）',en:'Aura',g:'文化与意识形态',
+ one:'艺术品因其独一无二的时空存在而具有的神圣氛围，在可复制技术条件下走向消散。',
+ detail:'本雅明指出，传统艺术品的价值来自其"此时此地"的唯一性与依附于仪式的膜拜价值，而摄影与电影使复制成为常态，作品脱离原境、走向大众，灵光随之消散。他对此并不全然哀悼：灵光的衰落瓦解了艺术的神圣权威，使艺术有可能从仪式转向政治实践；但他同时警告，法西斯主义正试图用"政治的审美化"重新召唤灵光，而回应之道是"艺术的政治化"。此文是媒介研究的奠基文献。',
+ work:['机械复制时代的艺术作品','1936'],people:['benjamin','adorno']},
+{term:'情感结构',en:'Structure of Feeling',g:'文化与意识形态',
+ one:'某个时代正在形成、尚未被固定为正式观念的共同经验与感受方式。',
+ detail:'威廉斯用这一略显矛盾的搭配，捕捉那些已经被切实感受到、却还没有被制度、教义或理论明确表述出来的社会经验——它有结构（可分辨、成体系），又是活生生的感受。他认为文学艺术往往最早记录这类尚在生成中的经验，因此文化分析不能只处理已经沉淀为意识形态的部分。这一概念为研究社会变迁中的"新兴"文化力量提供了工具，也体现了他反对把文化视为经济附属物的立场。',
+ work:['漫长的革命','1961'],people:['williams']},
+{term:'文化唯物主义',en:'Cultural Materialism',g:'文化与意识形态',
+ one:'把文化本身视为物质性的社会生产实践，而非上层建筑的被动反映。',
+ detail:'威廉斯主张，写作、印刷、广播、教育都是需要投入物质资源与劳动的实践活动，语言与意识本身就是社会物质过程的一部分，因而不该被放进"上层建筑"这个次级位置。他借用葛兰西的霸权概念，并补充"残余的""主导的""新兴的"三种文化力量的区分，用以分析任何时刻文化内部的复杂张力。这一路径与霍加特、霍尔等人的工作共同奠定了英国文化研究。',
+ work:['马克思主义与文学','1977'],people:['williams','gramsci']},
+{term:'单向度',en:'One-Dimensionality',g:'文化与意识形态',
+ one:'发达工业社会通过物质满足消解了人们的否定性思维，使社会呈现出没有反对面的状态。',
+ detail:'马尔库塞指出，晚期资本主义凭借技术进步与消费丰裕，把原本具有颠覆潜能的需求、艺术乃至反抗话语都吸纳进体制之内，制造出一种表面自由、实则丧失批判维度的"幸福意识"；人们真诚地在商品中认出自己，压抑因而不再被体验为压抑。他把这种状态称为"舒适、平稳、合理的不自由"，并因此把变革希望寄托于学生、少数族裔、失业者等尚未被完全整合的边缘群体，这也是他成为 1968 年精神导师的原因。',
+ work:['单向度的人','1964'],people:['marcuse']},
+{term:'社会性格',en:'Social Character',g:'文化与意识形态',
+ one:'一个群体成员共有的性格结构，使人们"想做"社会要求他们做的事。',
+ detail:'弗洛姆试图在经济基础与意识形态之间补上心理学的中介环节：社会不能只靠外部强制运转，它必须塑造出与之匹配的性格，让服从变成自愿甚至愉悦。《逃避自由》分析了现代人从传统束缚中解放后所面临的孤独与无力感，指出这种"自由的重负"如何催生出权威主义性格，为法西斯主义提供了群众心理基础。这一分析框架对理解当代民粹主义的情绪动力仍具启发。',
+ work:['逃避自由','1941'],people:['fromm']},
+{term:'长波理论',en:'Long Waves',g:'政治经济学',
+ one:'资本主义发展呈现约五十年为周期的扩张与停滞交替的长期波动。',
+ detail:'曼德尔在康德拉季耶夫的统计观察基础上作了马克思主义的改造：他认为从停滞转入扩张并非经济体系的自动结果，而需要战争、革命失败、原料价廉、新技术革命等"外生"因素大幅提升利润率；而从扩张转入停滞则可由内在机制解释。据此他把战后长期繁荣视为一个特定长波的上升段，并在 1970 年代初就预告其终结。这一框架至今仍被用于讨论新自由主义周期与数字技术革命的位置。',
+ work:['晚期资本主义','1972'],people:['mandel']},
+{term:'交叉性',en:'Intersectionality',g:'性别与种族',
+ one:'种族、性别、阶级等压迫机制相互交织，不能被拆开单独分析。',
+ detail:'贝尔·胡克斯批评主流女性主义把"女性"默认为白人中产女性，从而把"走出家庭去工作"当作解放，却无视黑人与劳动阶级女性从来就在工作、且工作本身即是压迫场所的事实。她主张必须把白人至上、父权制与资本主义视为一个相互支撑的整体系统来分析和反抗。这一思路与稍后克伦肖正式提出的"交叉性"概念相互呼应，深刻改变了女性主义、劳工研究与社会政策的分析方式。',
+ work:['女性主义理论：从边缘到中心','1984'],people:['hooks','dubois']},
+{term:'双重意识',en:'Double Consciousness',g:'性别与种族',
+ one:'在种族压迫社会中，黑人被迫同时用自己的和主流社会强加的两套目光审视自身。',
+ detail:'杜波依斯在《黑人的灵魂》中写道，非裔美国人始终感觉自己在"透过他人的眼睛"看自己，用一个满怀轻蔑与怜悯的世界的尺度衡量自己的灵魂，由此产生一种撕裂的自我意识：既是美国人，又是黑人，两种身份彼此角力。这种撕裂既是压迫的产物，也赋予被压迫者一种主流群体所不具备的"第二视力"——看穿社会自我叙述的能力。概念后被广泛借用于移民、后殖民等双重身份处境。',
+ work:['黑人的灵魂','1903'],people:['dubois']},
+{term:'家务劳动社会化',en:'Socialization of Housework',g:'性别与种族',
+ one:'把烹饪、育儿、清洁等无偿家务转为社会性公共服务，是妇女解放的物质前提。',
+ detail:'柯伦泰与蔡特金等人主张，仅有法律上的男女平等并不足以解放妇女：只要抚养与家务仍被视为私人的、女性天然的义务，参与公共生活就永远是双重负担。她们推动公共食堂、托儿所、洗衣房与产假制度的建立，试图让再生产劳动获得社会承认。这些实验在苏俄初期部分推行，后因资源匮乏与政策转向而收缩，但其提出的问题——无偿再生产劳动如何被计入社会总劳动——至今仍是女性主义政治经济学的核心议题。',
+ work:['新妇女论','1918'],people:['kollontai','zetkin']}
+];
+
+/* ═══════════════════════════════════════════════
+   二、安全存储层
+   ═══════════════════════════════════════════════ */
+const Store = (function(){
+  const KEY = 'mx_books';
+  let engine = null, backend = 'memory', mem = null;
+  function probe(name){
+    try{
+      const s = window[name];
+      if(!s) return null;
+      const t = '__mx_probe__';
+      s.setItem(t,'1'); s.removeItem(t);
+      return s;
+    }catch(e){ return null; }
+  }
+  engine = probe('localStorage');
+  if(engine){ backend = 'local'; }
+  else { engine = probe('sessionStorage'); if(engine) backend = 'session'; }
+  return {
+    backend: backend,
+    persistent: backend === 'local',
+    sessionOnly: backend === 'session',
+    get(){
+      try{
+        const raw = engine ? engine.getItem(KEY) : mem;
+        const v = raw ? JSON.parse(raw) : [];
+        return Array.isArray(v) ? v : [];
+      }catch(e){ return []; }
+    },
+    set(v){
+      const raw = JSON.stringify(v);
+      try{ if(engine) engine.setItem(KEY, raw); else mem = raw; }
+      catch(e){ engine = null; backend = 'memory'; mem = raw; }
+    }
+  };
+})();
+
+function safeSet(k,v){ try{ localStorage.setItem(k,v); }catch(e){ try{ sessionStorage.setItem(k,v); }catch(e2){} } }
+function safeGet(k){ try{ const v=localStorage.getItem(k); if(v!==null) return v; }catch(e){} try{ return sessionStorage.getItem(k); }catch(e){ return null; } }
+
+/* ═══════════════════════════════════════════════
+   三、渲染与交互
+   ═══════════════════════════════════════════════ */
+const $=s=>document.querySelector(s), $$=s=>[...document.querySelectorAll(s)];
+const ARCHIVE='https://www.marxists.org/chinese/';
+const link=p=>p.slug?ARCHIVE+p.slug+'/index.htm':ARCHIVE+'index.html';
+const bing=n=>'https://www.bing.com/search?q='+encodeURIComponent('site:marxists.org/chinese '+n);
+const esc=s=>String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;').replace(/'/g,'&#39;');
+const conceptsOf = slug => slug ? CONCEPTS.filter(c=>c.people.indexOf(slug)>-1) : [];
+
+/* —— 页面路由 —— */
+const PAGES=[
+ {id:'home',    label:'首页'},
+ {id:'history', label:'历史发展'},
+ {id:'people',  label:'人物'},
+ {id:'dict',    label:'概念词典'},
+ {id:'read',    label:'阅读清单'},
+ {id:'res',     label:'资源说明'}
+];
+let curPage='home', statsDone=false;
+
+function drawTabs(){
+ $('#tabs').innerHTML=PAGES.map(p=>
+  `<a href="#/${p.id}" class="tab ${p.id===curPage?'on':''}" data-p="${p.id}">${p.label}</a>`).join('');
+}
+function drawPageNav(){
+ const i=PAGES.findIndex(p=>p.id===curPage);
+ const prev=i>0?PAGES[i-1]:null, next=i<PAGES.length-1?PAGES[i+1]:null;
+ $('#pagenav').innerHTML=
+  (prev?`<a href="#/${prev.id}" class="group text-left">
+     <div class="text-xs text-slate2 mb-1">← 上一栏目</div>
+     <div class="font-bold group-hover:text-crimson transition">${prev.label}</div></a>`:'<span></span>')+
+  (next?`<a href="#/${next.id}" class="group text-right">
+     <div class="text-xs text-slate2 mb-1">下一栏目 →</div>
+     <div class="font-bold group-hover:text-crimson transition">${next.label}</div></a>`:'<span></span>');
+}
+function show(id){
+ curPage=id;
+ $$('.page').forEach(s=>{
+  const on = s.dataset.page===id;
+  s.classList.toggle('hidden',!on);
+  if(on){ s.classList.remove('pgin'); void s.offsetWidth; s.classList.add('pgin'); }
+ });
+ drawTabs(); drawPageNav();
+ document.title = (id==='home'?'马克思主义 · 源与流':PAGES.find(p=>p.id===id).label+' · 马克思主义 · 源与流');
+ obsAll();
+ if(id==='home' && !statsDone){
+  statsDone=true;
+  count('s1',TL.length);count('s2',P.length);
+  count('s3',P.reduce((a,p)=>a+p.w.length,0));count('s4',CONCEPTS.length);
+ }
+}
+function route(){
+ const id=(location.hash||'').replace(/^#\/?/,'').split('?')[0];
+ show(PAGES.some(p=>p.id===id)?id:'home');
+}
+function go(id){
+ if((location.hash||'').replace(/^#\/?/,'')===id){ show(id); }
+ else { location.hash='#/'+id; }
+}
+addEventListener('hashchange',()=>{ route(); scrollTo({top:0,behavior:'auto'}); });
+
+/* —— 时间轴 —— */
+let curR='全部';
+function drawR(){
+ $('#rfilter').innerHTML=REGIONS.map(r=>
+  `<button class="chip px-4 py-1.5 rounded-full border border-ink/15 text-sm hover:border-crimson transition ${r===curR?'act':''}" data-r="${r}">${r}</button>`).join('');
+ $$('#rfilter .chip').forEach(b=>b.onclick=()=>{curR=b.dataset.r;drawR();drawTL()});
+}
+function drawTL(){
+ const list=curR==='全部'?TL:TL.filter(e=>e.r.includes(curR)||e.r.includes('全球'));
+ $('#timeline').innerHTML=list.map(e=>`
+  <div class="reveal relative">
+   <span class="absolute -left-8 top-1.5 w-5 h-5 rounded-full ${e.hi?'bg-crimson ring-4 ring-crimson/15':'bg-gold ring-4 ring-gold/15'}"></span>
+   <div class="flex flex-wrap items-center gap-2 mb-1.5">
+    <span class="text-sm font-bold text-rust">${e.y}</span>
+    ${e.r.map(r=>`<span class="text-[11px] px-2 py-0.5 rounded-full bg-ink/5 text-slate2">${r}</span>`).join('')}
+   </div>
+   <h3 class="text-lg sm:text-xl font-bold mb-2">${e.t}</h3>
+   <p class="text-slate2 leading-relaxed max-w-3xl text-[15px] mb-3">${e.d}</p>
+   ${e.people && e.people.length ? `<div class="flex flex-wrap gap-2">
+     ${e.people.map(s=>{const per=P.find(p=>p.slug===s);
+       return per?`<button onclick="highlightPeople(['${s}'])" class="text-xs px-3 py-1 rounded-full bg-crimson/8 text-crimson hover:bg-crimson hover:text-paper transition">👤 ${per.n}</button>`:'';
+     }).join('')}</div>` : ''}
+  </div>`).join('');
+ obsAll();
+}
+
+/* —— 人物 —— */
+let curC='全部', curQ='';
+function drawC(){
+ $('#cfilter').innerHTML=CATS.map(c=>
+  `<button class="chip px-4 py-1.5 rounded-full border border-ink/15 text-sm bg-white hover:border-crimson transition ${c===curC?'act':''}" data-c="${c}">${c}</button>`).join('');
+ $$('#cfilter .chip').forEach(b=>b.onclick=()=>{curC=b.dataset.c;drawC();drawP()});
+}
+function drawP(){
+ const list=P.filter(p=>{
+  const okC=curC==='全部'||p.cat===curC;
+  const s=(p.n+(p.en||'')+p.c+p.cat+p.tag.join('')+p.bio).toLowerCase();
+  return okC&&s.includes(curQ.toLowerCase());
+ });
+ $('#empty').classList.toggle('hidden',list.length>0);
+ $('#grid').innerHTML=list.map(p=>`
+  <article data-slug="${p.slug||''}" class="reveal group p-6 rounded-2xl bg-card border border-ink/8 hover:border-crimson/40 hover:shadow-xl transition cursor-pointer flex flex-col"
+           onclick="openModal(${P.indexOf(p)})">
+   <div class="flex items-start justify-between mb-3">
+    <span class="text-[11px] px-2 py-0.5 rounded-full bg-crimson/8 text-crimson">${p.cat}</span>
+    <span class="text-xs text-slate2">${p.y}</span>
+   </div>
+   <h3 class="text-lg font-bold leading-snug mb-0.5">${p.n}</h3>
+   ${p.en?`<p class="text-xs text-slate2 mb-1">${p.en}</p>`:''}
+   <p class="text-xs text-rust mb-3">${p.c}</p>
+   <p class="text-sm text-slate2 leading-relaxed line-clamp-3 mb-4 flex-1">${p.bio}</p>
+   <div class="flex flex-wrap gap-1.5">${p.tag.map(t=>`<span class="text-[11px] px-2 py-0.5 rounded bg-ink/5 text-slate2">${t}</span>`).join('')}</div>
+  </article>`).join('');
+ obsAll();
+}
+
+/* —— 概念词典 —— */
+let curG='全部';
+function drawG(){
+ $('#gfilter').innerHTML=GROUPS.map(g=>
+  `<button class="chip px-4 py-1.5 rounded-full border border-ink/15 text-sm bg-white hover:border-crimson transition ${g===curG?'act':''}" data-g="${g}">${g}</button>`).join('');
+ $$('#gfilter .chip').forEach(b=>b.onclick=()=>{curG=b.dataset.g;drawG();drawDict()});
+}
+function drawDict(){
+ const q=(($('#dq')||{}).value||'').toLowerCase();
+ const list=CONCEPTS.filter(c=>{
+  const okG=curG==='全部'||c.g===curG;
+  return okG && (c.term+(c.en||'')+c.one+c.detail).toLowerCase().includes(q);
+ });
+ $('#dempty').classList.toggle('hidden', list.length>0);
+ $('#dgrid').innerHTML=list.map(c=>`
+  <article class="reveal group p-6 rounded-2xl bg-card border border-ink/8 hover:border-crimson/40 hover:shadow-xl transition cursor-pointer flex flex-col"
+    onclick="openConcept(${CONCEPTS.indexOf(c)})">
+   <span class="text-[11px] px-2 py-0.5 rounded-full bg-gold/15 text-rust self-start mb-3">${c.g}</span>
+   <h3 class="text-lg font-bold mb-1">${c.term}</h3>
+   ${c.en?`<p class="text-xs text-slate2 mb-2">${c.en}</p>`:''}
+   <p class="text-sm text-slate2 leading-relaxed line-clamp-3">${c.one}</p>
+  </article>`).join('');
+ obsAll();
+}
+function openConcept(i){
+ const c=CONCEPTS[i];
+ $('#mHead').innerHTML=`
+  <span class="text-[11px] px-2 py-0.5 rounded-full bg-gold/15 text-rust">概念 · ${c.g}</span>
+  <h3 class="text-2xl sm:text-3xl font-bold mt-2">${c.term}</h3>
+  ${c.en?`<p class="text-sm text-slate2 mt-1">${c.en}</p>`:''}`;
+ $('#mBody').innerHTML=`
+  <div class="space-y-8 max-w-3xl">
+   <p class="text-lg font-bold leading-relaxed">${c.one}</p>
+   <div><h4 class="text-xs tracking-[.2em] text-rust mb-3">详解</h4>
+    <p class="text-slate2 leading-[1.9]">${c.detail}</p></div>
+   <div><h4 class="text-xs tracking-[.2em] text-rust mb-3">首次提出／代表著作</h4>
+    <p class="text-slate2">《${c.work[0]}》<span class="text-xs ml-2">（${c.work[1]}）</span></p></div>
+   <div><h4 class="text-xs tracking-[.2em] text-rust mb-3">相关人物</h4>
+    <div class="flex flex-wrap gap-2">
+     ${c.people.map(s=>{const p=P.find(x=>x.slug===s);
+      return p?`<button onclick="goToPerson('${s}')" class="text-xs px-3 py-1.5 rounded-full bg-crimson/8 text-crimson hover:bg-crimson hover:text-paper transition">${p.n} →</button>`:'';}).join('')}
+    </div></div>
+  </div>`;
+ $('#modal').classList.remove('hidden');document.body.classList.add('noscroll');
+ $('#mBody').scrollTop=0;
+}
+function goToPerson(slug){ closeModal(); highlightPeople([slug]); }
+
+/* —— 时间轴／词典 → 人物 高亮跳转 —— */
+function highlightPeople(slugs){
+ if(!slugs||!slugs.length) return;
+ curC='全部'; curQ='';
+ const qEl=$('#q'); if(qEl) qEl.value='';
+ drawC(); drawP();
+ go('people');
+ setTimeout(()=>{
+  let first=null;
+  slugs.forEach(s=>{
+   const card=document.querySelector(`#grid [data-slug="${s}"]`);
+   if(card){
+    card.classList.add('ring-4','ring-crimson');
+    setTimeout(()=>card.classList.remove('ring-4','ring-crimson'),2600);
+    if(!first) first=card;
+   }
+  });
+  if(first) first.scrollIntoView({behavior:'smooth',block:'center'});
+ },120);
+}
+
+/* —— 人物弹窗 —— */
+function openModal(i){
+ const p=P[i];
+ const rel=conceptsOf(p.slug);
+ $('#mHead').innerHTML=`
+  <span class="text-[11px] px-2 py-0.5 rounded-full bg-crimson/10 text-crimson">${p.cat}</span>
+  <h3 class="text-2xl sm:text-3xl font-bold mt-2">${p.n}</h3>
+  <p class="text-sm text-slate2 mt-1">${p.en?p.en+' · ':''}${p.y} · ${p.c}</p>`;
+ $('#mBody').innerHTML=`
+  <div class="space-y-8 max-w-3xl">
+   <div><h4 class="text-xs tracking-[.2em] text-rust mb-3">生平</h4>
+    <p class="text-slate2 leading-[1.9]">${p.bio}</p></div>
+   <div><h4 class="text-xs tracking-[.2em] text-rust mb-3">主要贡献</h4>
+    <ul class="space-y-2.5">${p.con.map(c=>`<li class="flex gap-3 text-slate2 leading-relaxed"><span class="text-gold shrink-0">◆</span><span>${c}</span></li>`).join('')}</ul></div>
+   <div><h4 class="text-xs tracking-[.2em] text-rust mb-3">代表著作</h4>
+    <div class="space-y-2">${p.w.map((w,k)=>`
+     <div class="flex items-center gap-3 p-3.5 rounded-xl bg-white border border-ink/8">
+      <div class="flex-1 min-w-0">
+       <div class="font-bold text-[15px]">《${w[0]}》<span class="text-xs text-slate2 font-normal ml-2">${w[1]}</span></div>
+       ${w[2]?`<div class="text-xs text-slate2 mt-0.5">${w[2]}</div>`:''}
+      </div>
+      <a href="${link(p)}" target="_blank" rel="noopener"
+         class="shrink-0 text-xs px-3 py-1.5 rounded-full border border-ink/15 hover:border-crimson hover:text-crimson transition">阅读</a>
+      <button onclick="addBook(${i},${k})"
+         class="shrink-0 w-8 h-8 rounded-full bg-crimson/8 text-crimson hover:bg-crimson hover:text-paper transition" title="加入书单">＋</button>
+     </div>`).join('')}</div></div>
+   ${rel.length?`<div><h4 class="text-xs tracking-[.2em] text-rust mb-3">相关概念</h4>
+    <div class="flex flex-wrap gap-2">
+     ${rel.map(c=>`<button onclick="openConcept(${CONCEPTS.indexOf(c)})" class="text-xs px-3 py-1.5 rounded-full bg-gold/15 text-rust hover:bg-gold hover:text-ink transition">${c.term} →</button>`).join('')}
+    </div>
+    <p class="text-xs text-slate2 mt-3">点击可直接查看该概念的定义与详解。</p></div>`:''}
+   <div class="flex flex-wrap gap-3 pt-2">
+    <a href="${link(p)}" target="_blank" rel="noopener" class="px-6 py-2.5 rounded-full bg-crimson text-paper hover:bg-rust transition text-sm">前往文库作者页 ↗</a>
+    <a href="${bing(p.n)}" target="_blank" rel="noopener" class="px-6 py-2.5 rounded-full border border-ink/20 hover:border-crimson hover:text-crimson transition text-sm">在文库中搜索此人 ↗</a>
+   </div>
+   <p class="text-xs text-slate2 pt-2 border-t border-ink/8">
+    注：本站不托管任何原文，"阅读"按钮跳转至中文马克思主义文库作者页，在该页目录中即可找到对应篇目。若链接失效，请用右侧搜索按钮查找。
+   </p>
+  </div>`;
+ $('#modal').classList.remove('hidden');document.body.classList.add('noscroll');
+ $('#mBody').scrollTop=0;
+}
+function closeModal(){$('#modal').classList.add('hidden');document.body.classList.remove('noscroll')}
+
+/* —— 书单 —— */
+let BK = Store.get();
+function save(){ Store.set(BK); const c=$('#cnt'); if(c) c.textContent=BK.length; }
+function addBook(pi,wi){
+  const p=P[pi], w=p.w[wi];
+  if(BK.some(b=>b.t===w[0] && b.a===p.n)){ toast('已在书单中'); return; }
+  BK.push({t:w[0], a:p.n, y:w[1], u:link(p)});
+  save(); toast('已加入《'+w[0]+'》'); drawD();
+}
+function delBook(i){ BK.splice(i,1); save(); drawD(); }
+function clearList(){ if(confirm('确定清空整个书单？')){ BK=[]; save(); drawD(); } }
+function drawD(){
+  let notice='';
+  if(Store.sessionOnly){
+    notice=`<div class="p-3 rounded-lg bg-amber-50 border-l-4 border-gold text-xs text-slate2 leading-relaxed">
+      当前为临时存储，关闭标签页后书单会清空。建议随时导出保存。</div>`;
+  }else if(!Store.persistent){
+    notice=`<div class="p-3 rounded-lg bg-amber-50 border-l-4 border-gold text-xs text-slate2 leading-relaxed">
+      当前预览环境不允许本地存储，书单仅保存在内存中，<strong>刷新页面即丢失</strong>。<br>
+      部署到正式网址后会自动持久保存。</div>`;
+  }
+  const items = BK.length
+    ? BK.map((b,i)=>`
+      <div class="p-4 rounded-xl bg-white border border-ink/8">
+       <div class="flex justify-between gap-3">
+        <div class="min-w-0">
+         <div class="font-bold text-[15px]">《${esc(b.t)}》</div>
+         <div class="text-xs text-slate2 mt-1">${esc(b.a)} · ${esc(b.y)}</div>
+        </div>
+        <button onclick="delBook(${i})" class="shrink-0 text-slate2 hover:text-crimson transition">✕</button>
+       </div>
+       <a href="${b.u}" target="_blank" rel="noopener" class="inline-block mt-2 text-xs text-crimson hover:underline">前往阅读 ↗</a>
+      </div>`).join('')
+    : '<p class="text-slate2 text-sm text-center py-10">书单还是空的。<br>去人物卡片里点 ＋ 添加吧。</p>';
+  $('#dBody').innerHTML = notice + items;
+}
+function openList(){ drawD(); $('#drawer').classList.remove('hidden'); document.body.classList.add('noscroll'); }
+function closeList(){ $('#drawer').classList.add('hidden'); document.body.classList.remove('noscroll'); }
+
+/* —— 导出：Markdown —— */
+function buildMD(){
+  const d=new Date().toLocaleDateString('zh-CN');
+  let md=`# 马克思主义阅读书单\n\n> 生成于 ${d} · 共 ${BK.length} 项\n> 来源：马克思主义 · 源与流（个人学习站点）\n\n---\n\n`;
+  BK.forEach((b,i)=>{
+    md+=`## ${i+1}. 《${b.t}》\n\n- **作者**：${b.a}\n- **年代**：${b.y}\n`;
+    md+=`- **文库链接**：[中文马克思主义文库 · ${b.a} 作者页](${b.u})\n`;
+    md+=`- **阅读进度**：☐ 未开始　☐ 进行中　☐ 已读完\n- **笔记**：\n\n`;
+  });
+  md+=`---\n\n*本清单仅含外部链接，不含任何原文；引用请以人民出版社等权威译本为准。*\n`;
+  return md;
+}
+
+/* —— 导出：网页（链接可直接点） —— */
+function buildHTML(){
+  const d=new Date().toLocaleDateString('zh-CN');
+  const rows=BK.map(b=>`
+   <li>
+    <h2>《${esc(b.t)}》</h2>
+    <p class="meta">${esc(b.a)} · ${esc(b.y)}</p>
+    <p><a href="${esc(b.u)}" target="_blank" rel="noopener">→ 前往中文马克思主义文库阅读</a></p>
+    <p class="ln">阅读进度：☐ 未开始　☐ 进行中　☐ 已读完</p>
+    <p class="ln">笔记：</p>
+   </li>`).join('');
+  return `<!DOCTYPE html><html lang="zh-CN"><head><meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>马克思主义阅读书单 ${d}</title>
+<style>
+ body{max-width:44rem;margin:3rem auto;padding:0 1.2rem;background:#f7f4ee;color:#191817;
+  font-family:Georgia,'Songti SC','SimSun',serif;line-height:1.85}
+ h1{font-size:1.8rem;margin:0 0 .5rem;border-bottom:2px solid #8c1c13;padding-bottom:.6rem}
+ .sub{color:#57544e;font-size:.85rem;margin:0 0 2.4rem}
+ ol{list-style:none;padding:0;margin:0;counter-reset:n}
+ li{counter-increment:n;background:#fffdf9;border:1px solid #e4dfd4;border-radius:14px;
+  padding:1.3rem 1.5rem;margin-bottom:1rem}
+ li h2{font-size:1.1rem;margin:0 0 .2rem}
+ li h2::before{content:counter(n) ". ";color:#bf4342}
+ .meta{color:#57544e;font-size:.82rem;margin:.1rem 0 .7rem}
+ a{color:#8c1c13}
+ .ln{font-size:.82rem;color:#57544e;margin:.3rem 0}
+ footer{margin-top:2.6rem;font-size:.78rem;color:#57544e;border-top:1px solid #e4dfd4;padding-top:1rem}
+ @media print{body{background:#fff}li{break-inside:avoid}}
+</style></head><body>
+<h1>马克思主义阅读书单</h1>
+<p class="sub">生成于 ${d} · 共 ${BK.length} 项 · 来源：马克思主义 · 源与流（个人学习站点）</p>
+<ol>${rows}</ol>
+<footer>本清单仅含外部链接，不托管任何原文；引用请以人民出版社等权威译本为准。</footer>
+</body></html>`;
+}
+function exportHTML(){
+  if(!BK.length){ toast('书单是空的'); return; }
+  const html=buildHTML();
+  const d=new Date().toLocaleDateString('zh-CN').replace(/\//g,'-');
+  try{
+    const blob=new Blob([html],{type:'text/html;charset=utf-8'});
+    const url=URL.createObjectURL(blob);
+    const a=document.createElement('a');
+    a.href=url; a.download='马克思主义阅读书单_'+d+'.html'; a.rel='noopener';
+    document.body.appendChild(a); a.click(); a.remove();
+    setTimeout(()=>URL.revokeObjectURL(url),1000);
+    toast('已导出网页版，双击文件即可用浏览器打开');
+  }catch(e){
+    toast('当前环境禁止下载，已切换为复制');
+    showText(html);
+  }
+}
+function exportList(){
+  if(!BK.length){ toast('书单是空的'); return; }
+  const md=buildMD();
+  const d=new Date().toLocaleDateString('zh-CN').replace(/\//g,'-');
+  try{
+    const blob=new Blob([md],{type:'text/markdown;charset=utf-8'});
+    const url=URL.createObjectURL(blob);
+    const a=document.createElement('a');
+    a.href=url; a.download='马克思主义阅读书单_'+d+'.md'; a.rel='noopener';
+    document.body.appendChild(a); a.click(); a.remove();
+    setTimeout(()=>URL.revokeObjectURL(url),1000);
+    toast('已导出 Markdown（若无反应请点"复制为文本"）');
+  }catch(e){ toast('当前环境禁止下载，已切换为复制'); showText(md); }
+}
+function copyList(){
+  if(!BK.length){ toast('书单是空的'); return; }
+  const md=buildMD();
+  if(navigator.clipboard && navigator.clipboard.writeText){
+    navigator.clipboard.writeText(md).then(()=>toast('已复制到剪贴板'),()=>fallbackCopy(md));
+  }else{ fallbackCopy(md); }
+}
+function fallbackCopy(md){
+  try{
+    const ta=document.createElement('textarea');
+    ta.value=md; ta.style.cssText='position:fixed;top:-9999px;left:-9999px;';
+    document.body.appendChild(ta); ta.focus(); ta.select();
+    const ok=document.execCommand('copy'); ta.remove();
+    if(ok){ toast('已复制到剪贴板'); return; }
+  }catch(e){}
+  showText(md);
+}
+function showText(md){
+  const wrap=document.createElement('div');
+  wrap.className='fixed inset-0 z-[70] flex items-center justify-center p-4';
+  wrap.innerHTML=`
+    <div class="absolute inset-0 bg-black/60 backdrop-blur-sm"></div>
+    <div class="relative w-full max-w-2xl bg-paper rounded-2xl shadow-2xl overflow-hidden fadein">
+      <div class="flex items-center justify-between p-5 border-b border-ink/10">
+        <h3 class="font-bold">手动复制书单</h3>
+        <button class="close w-9 h-9 rounded-full border border-ink/20 hover:bg-ink hover:text-paper transition">✕</button>
+      </div>
+      <div class="p-5">
+        <p class="text-sm text-slate2 mb-3">当前环境限制了自动下载／复制。请全选下面内容，手动复制后保存为文件。</p>
+        <textarea class="w-full h-72 p-3 rounded-xl border border-ink/12 bg-white text-sm thin" readonly></textarea>
+      </div>
+    </div>`;
+  document.body.appendChild(wrap);
+  const ta=wrap.querySelector('textarea'); ta.value=md; ta.focus(); ta.select();
+  const close=()=>wrap.remove();
+  wrap.querySelector('.close').onclick=close;
+  wrap.firstElementChild.onclick=close;
+}
+function loadPreset(){
+  const pre=[['共产党宣言','马克思 / 恩格斯','1848','marx'],['社会主义从空想到科学的发展','恩格斯','1880','engels'],
+   ['路易·波拿巴的雾月十八日','马克思','1852','marx'],['国家与革命','列宁','1917','lenin'],
+   ['社会改良还是革命？','罗莎·卢森堡','1899','luxemburg'],['狱中札记','葛兰西','1929–35','gramsci']];
+  pre.forEach(x=>{ if(!BK.some(b=>b.t===x[0])) BK.push({t:x[0],a:x[1],y:x[2],u:ARCHIVE+x[3]+'/index.htm'}); });
+  save(); openList(); toast('已载入入门六本');
+}
+function toast(m){
+  const el=document.createElement('div');
+  el.className='fixed left-1/2 -translate-x-1/2 bottom-24 z-[80] px-5 py-2.5 rounded-full bg-ink text-paper text-sm shadow-xl fadein';
+  el.textContent=m; document.body.appendChild(el); setTimeout(()=>el.remove(),1800);
+}
+
+/* —— 通用复制（联系方式用） —— */
+function copyTxt(t,label){
+  const done=()=>toast('已复制'+(label||''));
+  if(navigator.clipboard && navigator.clipboard.writeText){
+    navigator.clipboard.writeText(t).then(done,()=>plainCopy(t,label));
+  }else{ plainCopy(t,label); }
+}
+function plainCopy(t,label){
+  try{
+    const ta=document.createElement('textarea');
+    ta.value=t; ta.style.cssText='position:fixed;top:-9999px;left:-9999px;';
+    document.body.appendChild(ta); ta.focus(); ta.select();
+    const ok=document.execCommand('copy'); ta.remove();
+    toast(ok ? ('已复制'+(label||'')) : '复制失败，请手动选中文字');
+  }catch(e){ toast('复制失败，请手动选中文字'); }
+}
+
+/* —— 深色模式 —— */
+function applyTheme(t){
+  document.documentElement.classList.toggle('dark', t==='dark');
+  const b=$('#themeBtn'); if(b) b.textContent = t==='dark' ? '☀️' : '🌙';
+}
+function toggleTheme(){
+  const next = document.documentElement.classList.contains('dark') ? 'light' : 'dark';
+  applyTheme(next); safeSet('mx_theme', next);
+}
+
+/* —— 通用 —— */
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('on');io.unobserve(e.target)}}),{threshold:.05});
+function obsAll(){$$('.reveal:not(.on)').forEach((el,i)=>{el.style.transitionDelay=(i%6)*50+'ms';io.observe(el)})}
+function count(id,n){let c=0;const t=setInterval(()=>{c+=Math.ceil(n/28);if(c>=n){c=n;clearInterval(t)}const e=$('#'+id);if(e)e.textContent=c},30)}
+
+document.getElementById('yr').textContent=new Date().getFullYear();
+$('#q').addEventListener('input',e=>{curQ=e.target.value;drawP()});
+$('#dq').addEventListener('input',drawDict);
+addEventListener('keydown',e=>{if(e.key==='Escape'){closeModal();closeList()}});
+addEventListener('scroll',()=>{
+ const y=scrollY, nav=$('#nav'), tt=$('#toTop');
+ ['shadow-sm'].forEach(c=>nav.classList.toggle(c,y>40));
+ tt.classList.toggle('opacity-0',y<500); tt.classList.toggle('pointer-events-none',y<500);
+});
+$('#toTop').onclick=()=>scrollTo({top:0,behavior:'smooth'});
+
+(function(){
+  const el=$('#storeInfo'); if(!el) return;
+  if(Store.persistent) el.textContent='存储状态：本地持久保存已启用。';
+  else if(Store.sessionOnly) el.textContent='存储状态：仅当前会话有效（关闭标签页后清空）。';
+  else el.textContent='存储状态：当前环境禁止本地存储，书单仅存于内存，刷新即失。部署到网址后自动恢复正常。';
+})();
+
+/* —— 启动 —— */
+(function init(){
+  const saved=safeGet('mx_theme');
+  applyTheme(saved==='dark' ? 'dark' : (saved==='light' ? 'light' : (matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light')));
+  drawR(); drawTL(); drawC(); drawP(); drawG(); drawDict(); save();
+  route();
+})();
+</script>
+</body>
+</html>
